@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 2,
+  "week": "2026-W48",
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "generatedAt": "2026-11-29T19:22:56.764Z",
+  "themes": {
+    "status": "ok",
+    "weeksObserved": 18,
+    "items": [
+      {
+        "label": "insmed",
+        "terms": [
+          "insmed",
+          "sanofi",
+          "acquisition",
+          "touting",
+          "strongest",
+          "buying",
+          "wager",
+          "largest",
+          "behind",
+          "massive",
+          "picking"
+        ],
+        "docCount": 29,
+        "lift": 6.45,
+        "score": 14.48,
+        "itemIds": [
+          "65ad74edc9d53df4",
+          "443c41120071f588",
+          "8ec03b021ee5fd39",
+          "68ba8b0d63539ca4",
+          "b4d0ef9ab7d89e76",
+          "a843e7cec27cb2b2",
+          "c6303647aeef58dd",
+          "0682ec332aa0b1d4"
+        ]
+      },
+      {
+        "label": "years",
+        "terms": [
+          "years",
+          "computed",
+          "bnt162b2",
+          "multicomponent",
+          "france",
+          "imatinib"
+        ],
+        "docCount": 28,
+        "lift": 3.97,
+        "score": 10.53,
+        "itemIds": [
+          "7124b9d43bebc4d7",
+          "d01e4e31aeceef19",
+          "843a55b94c288ab1",
+          "af0c55f478a654ff",
+          "68ba8b0d63539ca4",
+          "957359ce7a31d616",
+          "5d1bbf22f7cbdbea",
+          "18e7c1dcd07efe5d"
+        ]
+      },
+      {
+        "label": "specificity",
+        "terms": [
+          "specificity",
+          "syntax",
+          "exhaustive",
+          "rearrangement",
+          "encodes",
+          "dependency",
+          "i1417n",
+          "i1395g",
+          "tailoring",
+          "decreased",
+          "enzymatic"
+        ],
+        "docCount": 10,
+        "lift": 4.33,
+        "score": 6.69,
+        "itemIds": [
+          "92d1e442ecb4f3b0",
+          "fa1e00ef2e4dcb0d"
+        ]
+      },
+      {
+        "label": "cogent",
+        "terms": [
+          "cogent",
+          "cogent biosciences",
+          "prepares",
+          "bezuclastinib"
+        ],
+        "docCount": 9,
+        "lift": 4,
+        "score": 6,
+        "itemIds": [
+          "5d1bbf22f7cbdbea",
+          "b2b8a2c8971d0854",
+          "2c77e2bb60284c21"
+        ]
+      },
+      {
+        "label": "tissue",
+        "terms": [
+          "tissue",
+          "rpl41",
+          "complexity",
+          "layers"
+        ],
+        "docCount": 13,
+        "lift": 2.91,
+        "score": 5.56,
+        "itemIds": [
+          "2e6f1c31eac547b6",
+          "92d1e442ecb4f3b0",
+          "796d812aff10effb",
+          "e48b9305106068f4",
+          "c91f15be0f0ba17d",
+          "8f8e720cacc5c70c"
+        ]
+      },
+      {
+        "label": "assessment",
+        "terms": [
+          "assessment",
+          "orforglipron",
+          "nonpeptide",
+          "pancreatic"
+        ],
+        "docCount": 11,
+        "lift": 3.04,
+        "score": 5.32,
+        "itemIds": [
+          "1a45b1219789eb71",
+          "7b02253acc2dfc12",
+          "5c2d95af60d298c6"
+        ]
+      },
+      {
+        "label": "severe",
+        "terms": [
+          "severe",
+          "moderate",
+          "rf-409",
+          "d707a",
+          "pasi 75",
+          "esk-001",
+          "onward1",
+          "onward2",
+          "replicate"
+        ],
+        "docCount": 12,
+        "lift": 2.76,
+        "score": 5.08,
+        "itemIds": [
+          "af0c55f478a654ff",
+          "c6326f4bf36b6ae4",
+          "4d671a7b14fb5a25",
+          "5fa1816e44bff73f",
+          "abafb14d230de8b9",
+          "fca8f85a7c929347",
+          "bff217da3a6361d0"
+        ]
+      },
+      {
+        "label": "enhancer",
+        "terms": [
+          "enhancer"
+        ],
+        "docCount": 11,
+        "lift": 2.83,
+        "score": 4.97,
+        "itemIds": [
+          "92d1e442ecb4f3b0",
+          "0b7625c8e670b8bc"
+        ]
+      }
+    ]
+  },
+  "tallies": {
+    "approvals": [
+      {
+        "itemId": "90bafe5ac66c1c4c",
+        "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9"
+      },
+      {
+        "itemId": "c0975b21c6f77808",
+        "title": "FDA approves BridgeBio rare disease drug for muscular dystrophy"
+      },
+      {
+        "itemId": "5e3a37f04ca5ac4a",
+        "title": "Roche wins second FDA approval for breast cancer pill, opening up bigger market"
+      },
+      {
+        "itemId": "7124b9d43bebc4d7",
+        "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years"
+      },
+      {
+        "itemId": "1352eadf65d1e7ec",
+        "title": "Rinvoq secures FDA nod in vitiligo, portending market showdown with Incyte"
+      },
+      {
+        "itemId": "2aaf999a68636f75",
+        "title": "Roche’s potential breast cancer blockbuster drug wins second FDA nod"
+      },
+      {
+        "itemId": "25a0e6970f404c46",
+        "title": "FDA approves BridgeBio muscular dystrophy drug"
+      },
+      {
+        "itemId": "15eec86d00d4efd4",
+        "title": "FDA Approves New Drug to Treat Herpes Simplex Virus Lesions"
+      },
+      {
+        "itemId": "90bafe5ac66c1c4c",
+        "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9"
+      },
+      {
+        "itemId": "c0975b21c6f77808",
+        "title": "FDA approves BridgeBio rare disease drug for muscular dystrophy"
+      },
+      {
+        "itemId": "5e3a37f04ca5ac4a",
+        "title": "Roche wins second FDA approval for breast cancer pill, opening up bigger market"
+      },
+      {
+        "itemId": "7124b9d43bebc4d7",
+        "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years"
+      },
+      {
+        "itemId": "5d1bbf22f7cbdbea",
+        "title": "Cogent secures 2nd-line approval in rare GI cancer, the first in 20 years"
+      },
+      {
+        "itemId": "b2b8a2c8971d0854",
+        "title": "Cogent prepares for first commercial launch with GI tumor treatment"
+      },
+      {
+        "itemId": "3fa3fe8a4fee1415",
+        "title": "Amgen takes next step toward biosimilar Opdivo; Bristol Myers taps a new finance head"
+      },
+      {
+        "itemId": "90bafe5ac66c1c4c",
+        "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9"
+      },
+      {
+        "itemId": "95981fe05b47a284",
+        "title": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer"
+      },
+      {
+        "itemId": "2c77e2bb60284c21",
+        "title": "FDA approves Cogent’s drug for rare stomach cancer"
+      },
+      {
+        "itemId": "5d1bbf22f7cbdbea",
+        "title": "Cogent secures 2nd-line approval in rare GI cancer, the first in 20 years"
+      },
+      {
+        "itemId": "90bafe5ac66c1c4c",
+        "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9"
+      },
+      {
+        "itemId": "c0975b21c6f77808",
+        "title": "FDA approves BridgeBio rare disease drug for muscular dystrophy"
+      },
+      {
+        "itemId": "b2b8a2c8971d0854",
+        "title": "Cogent prepares for first commercial launch with GI tumor treatment"
+      },
+      {
+        "itemId": "1352eadf65d1e7ec",
+        "title": "Rinvoq secures FDA nod in vitiligo, portending market showdown with Incyte"
+      },
+      {
+        "itemId": "b2b8a2c8971d0854",
+        "title": "Cogent prepares for first commercial launch with GI tumor treatment"
+      },
+      {
+        "itemId": "3ead8eccdf6c397c",
+        "title": "Resistance to Pharmacological Ascorbate, Thioredoxin Reductase Inhibition, and Radiation in KEAP1 Mutant Lung Cancer Cells is Mediated by NRF2"
+      },
+      {
+        "itemId": "5d1bbf22f7cbdbea",
+        "title": "Cogent secures 2nd-line approval in rare GI cancer, the first in 20 years"
+      },
+      {
+        "itemId": "b2b8a2c8971d0854",
+        "title": "Cogent prepares for first commercial launch with GI tumor treatment"
+      },
+      {
+        "itemId": "2c77e2bb60284c21",
+        "title": "FDA approves Cogent’s drug for rare stomach cancer"
+      },
+      {
+        "itemId": "15eec86d00d4efd4",
+        "title": "FDA Approves New Drug to Treat Herpes Simplex Virus Lesions"
+      }
+    ],
+    "crls": [
+      {
+        "itemId": "c92a7244acadddd8",
+        "title": "Capricor weathers second DMD cell therapy snub as FDA alleges 'serious' data integrity concerns"
+      }
+    ],
+    "readouts": {
+      "met": [
+        "674d231f73d41072",
+        "85c6a205c2ae2884",
+        "da8306ce7548b471"
+      ],
+      "missed": [
+        "320d703d3a74e798"
+      ],
+      "mixed": []
+    },
+    "ma": {
+      "count": 33,
+      "totalUsdM": 1030075,
+      "largest": {
+        "itemId": "443c41120071f588",
+        "usdM": 41000
+      }
+    },
+    "financings": {
+      "count": 21,
+      "totalUsdM": 257937,
+      "byRound": {
+        "financing": 19,
+        "IPO": 2
+      }
+    },
+    "newPhase3": [
+      {
+        "nct": "NCT06672549",
+        "title": "A Platform Trial for Pediatric Participants With Obesity or Overweight (LY900040)",
+        "sponsor": "Eli Lilly"
+      },
+      {
+        "nct": "NCT07817875",
+        "title": "Efficacy, Safety, and Pharmacokinetics of Tirzepatide (LY3298176) Once Weekly Versus Placebo in Pediatric Participants 6 to Less Than 12 Years of Age Who Have Obesity (ADVANCE-SURMOUNT-KIDS)",
+        "sponsor": "Eli Lilly"
+      },
+      {
+        "nct": "NCT06937099",
+        "title": "Mirikizumab and Tirzepatide Administered in Adult Participants With Moderately to Severely Active Crohn's Disease and Obesity or Overweight",
+        "sponsor": "Eli Lilly"
+      },
+      {
+        "nct": "NCT06439277",
+        "title": "A Study of Tirzepatide in Adolescents With Obesity and Weight-Related Comorbidities (SURMOUNT-ADOLESCENTS-2)",
+        "sponsor": "Eli Lilly"
+      },
+      {
+        "nct": "NCT07228832",
+        "title": "Phase III Study of Ivonescimab or Bevacizumab Combined With FOLFOX in Patients With Metastatic Colorectal Cancer",
+        "sponsor": "Summit Therapeutics"
+      },
+      {
+        "nct": "NCT07668336",
+        "title": "A Study of Orforglipron (LY3502970) Compared With Dulaglutide in Pediatric Participants With Type 2 Diabetes",
+        "sponsor": "Eli Lilly"
+      },
+      {
+        "nct": "NCT07954349",
+        "title": "A Phase 3 Study of Rezpegaldesleukin (NKTR-358) in the Treatment of Patients ≥ 12 Years of Age With Moderate-to-Severe Atopic Dermatitis Previously Treated With Biologic and/or Oral JAK Inhibitor Therapy (ZENITH AD-3)",
+        "sponsor": "Nektar Therapeutics"
+      },
+      {
+        "nct": "NCT07241390",
+        "title": "A Study of Orforglipron (LY3502970) on Cardiovascular Outcomes in Adults With Atherosclerotic Cardiovascular Disease and/or Chronic Kidney Disease (ATTAIN-Outcomes)",
+        "sponsor": "Eli Lilly"
+      },
+      {
+        "nct": "NCT07223593",
+        "title": "Efficacy and Safety of Orforglipron in Participants With Peripheral Artery Disease",
+        "sponsor": "Eli Lilly"
+      },
+      {
+        "nct": "NCT07581002",
+        "title": "A Study to Assess Adverse Events and Change in Disease Activity When Intravenous (IV) Pivekimab Sunirine is Given in Combination With Oral Venetoclax and IV or Subcutaneous Azacitidine in Adult Participants With Acute Myeloid Leukemia (AML)",
+        "sponsor": "AbbVie"
+      },
+      {
+        "nct": "NCT04910685",
+        "title": "(HARBOR) Study to Evaluate Efficacy and Safety of BLU-263 Versus Placebo in Patients With Indolent Systemic Mastocytosis",
+        "sponsor": "Blueprint Medicines"
+      },
+      {
+        "nct": "NCT07067463",
+        "title": "A Study of Orelabrutinib in Patients With Primary Progressive Multiple Sclerosis",
+        "sponsor": "Zenas BioPharma"
+      }
+    ]
+  },
+  "topClusters": [
+    {
+      "clusterId": "c_7145d5ddef",
+      "leadItemId": "eaf50dc587b665a9",
+      "publisherCount": 2
+    },
+    {
+      "clusterId": "c_7024194d12",
+      "leadItemId": "492d30952104a9a2",
+      "publisherCount": 2
+    },
+    {
+      "clusterId": "c_7dce7be5f6",
+      "leadItemId": "9412fe8ae8775bb3",
+      "publisherCount": 2
+    },
+    {
+      "clusterId": "c_d0028795d8",
+      "leadItemId": "aa6cf65dd9ce8fbb",
+      "publisherCount": 2
+    },
+    {
+      "clusterId": "c_b7c0cb604f",
+      "leadItemId": "bff217da3a6361d0",
+      "publisherCount": 2
+    }
+  ],
+  "preprintShift": [
+    {
+      "term": "insmed",
+      "delta": 5
+    },
+    {
+      "term": "years",
+      "delta": 4.2
+    },
+    {
+      "term": "sanofi",
+      "delta": 4.1
+    },
+    {
+      "term": "gene editing",
+      "delta": 2.3
+    },
+    {
+      "term": "breast",
+      "delta": 2.1
+    },
+    {
+      "term": "tissue",
+      "delta": 1.9
+    }
+  ],
+  "degradedSources": [
+    "The Lancet (via Europe PMC)",
+    "Science journals (via Europe PMC)",
+    "NEJM (via Europe PMC)",
+    "JAMA specialty journals (via Europe PMC)",
+    "Fierce Biotech",
+    "Fierce Pharma",
+    "ClinicalTrials.gov"
+  ],
+  "lexiconSuggestions": [
+    "insmed",
+    "years",
+    "sanofi",
+    "specificity",
+    "cogent",
+    "tissue",
+    "assessment",
+    "severe",
+    "enhancer",
+    "association"
+  ]
+}

@@ -8,9 +8,9 @@
       "contentHash": "f3ca815190d94f95"
     },
     "biorxiv": {
-      "fetchedAt": "2026-11-28T18:59:56.609Z",
+      "fetchedAt": "2026-11-29T19:22:52.509Z",
       "status": 200,
-      "contentHash": "f56c0a069f3cb49c"
+      "contentHash": "cbc173a0730eacaf"
     },
     "cell": {
       "fetchedAt": "2026-08-03T03:50:06.396Z",
@@ -24,9 +24,9 @@
     },
     "clinicaltrials": {
       "etag": "\"0/0.34.1/mwyt8lmw-gzip\"",
-      "fetchedAt": "2026-11-28T18:59:47.782Z",
+      "fetchedAt": "2026-11-29T19:22:45.242Z",
       "status": 200,
-      "contentHash": "d5639ff3b037d676"
+      "contentHash": "e5660ca1fb1bc482"
     },
     "endpoints": {
       "etag": "\"7f7e7542112cc8f298052be46ff4ac2d-gzip\"",
@@ -36,9 +36,9 @@
       "contentHash": "5612a19d1d04057a"
     },
     "europepmc-aaas": {
-      "fetchedAt": "2026-11-28T18:59:53.034Z",
+      "fetchedAt": "2026-11-29T19:22:49.269Z",
       "status": 200,
-      "contentHash": "d2a22b5a16992907"
+      "contentHash": "0648cab04f92f884"
     },
     "europepmc-aging": {
       "fetchedAt": "2026-08-07T12:00:30.224Z",
@@ -46,9 +46,9 @@
       "contentHash": "5695619d079fa2bc"
     },
     "europepmc-cellpress": {
-      "fetchedAt": "2026-11-28T18:59:49.360Z",
+      "fetchedAt": "2026-11-29T19:22:46.769Z",
       "status": 200,
-      "contentHash": "57d897a2900331cd"
+      "contentHash": "d398c52d63f94b48"
     },
     "europepmc-clinical": {
       "fetchedAt": "2026-08-07T12:00:28.790Z",
@@ -56,24 +56,24 @@
       "contentHash": "4a320a7730d641ce"
     },
     "europepmc-jama": {
-      "fetchedAt": "2026-11-28T18:59:55.907Z",
+      "fetchedAt": "2026-11-29T19:22:51.620Z",
       "status": 200,
-      "contentHash": "10f685c498a4fc5e"
+      "contentHash": "42ee6c3a7e4553d5"
     },
     "europepmc-lancet": {
-      "fetchedAt": "2026-11-28T18:59:51.744Z",
+      "fetchedAt": "2026-11-29T19:22:48.025Z",
       "status": 200,
-      "contentHash": "6ece2c325c87b27c"
+      "contentHash": "e8a444406bc4e417"
     },
     "europepmc-nejm": {
-      "fetchedAt": "2026-11-28T18:59:54.592Z",
+      "fetchedAt": "2026-11-29T19:22:50.420Z",
       "status": 200,
-      "contentHash": "7fa4e11fa10d66ef"
+      "contentHash": "5a96fd876f5e735c"
     },
     "fda-press": {
-      "etag": "\"1795861423\"",
-      "lastModified": "Sat, 28 Nov 2026 10:23:43 GMT",
-      "fetchedAt": "2026-11-28T18:59:48.568Z",
+      "etag": "\"1795913146\"",
+      "lastModified": "Sun, 29 Nov 2026 00:45:46 GMT",
+      "fetchedAt": "2026-11-29T19:22:45.659Z",
       "status": 200,
       "contentHash": "30a4cb92a7cb76c6"
     },
@@ -85,21 +85,21 @@
       "contentHash": "45f24f6e50de6f83"
     },
     "fierce-pharma": {
-      "etag": "W/\"1795755918\"",
-      "lastModified": "Fri, 27 Nov 2026 05:05:18 GMT",
-      "fetchedAt": "2026-11-28T18:59:48.128Z",
+      "etag": "W/\"1795948098\"",
+      "lastModified": "Sun, 29 Nov 2026 10:28:18 GMT",
+      "fetchedAt": "2026-11-29T19:22:45.464Z",
       "status": 200,
-      "contentHash": "e19f6045cc24de18"
+      "contentHash": "589c0d862673651e"
     },
     "jama": {
-      "etag": "\"809c534e3b7cdd1:0\"",
+      "etag": "\"5122df4e3b7cdd1:0\"",
       "lastModified": "Tue, 24 Nov 2026 17:43:25 GMT",
-      "fetchedAt": "2026-11-24T21:20:42.784Z",
+      "fetchedAt": "2026-11-29T19:22:52.082Z",
       "status": 200,
       "contentHash": "47f82a643ff0b212"
     },
     "medrxiv": {
-      "fetchedAt": "2026-11-28T18:59:56.365Z",
+      "fetchedAt": "2026-11-29T19:22:52.472Z",
       "status": 200,
       "contentHash": "76657c8782d91527"
     },
@@ -135,7 +135,7 @@
     },
     "nature-cell-biol": {
       "etag": "\"f22c6a12855cd352c114e883aadbb339\"",
-      "fetchedAt": "2026-11-27T20:01:16.026Z",
+      "fetchedAt": "2026-11-29T19:22:54.676Z",
       "status": 200,
       "contentHash": "fb7764148a144ace"
     },
@@ -176,15 +176,15 @@
       "contentHash": "4d83bbaab183e9ff"
     },
     "science-news": {
-      "lastModified": "Sat, 28 Nov 2026 18:14:04 GMT",
-      "fetchedAt": "2026-11-28T18:59:55.542Z",
+      "lastModified": "Sun, 29 Nov 2026 19:04:40 GMT",
+      "fetchedAt": "2026-11-29T19:22:52.008Z",
       "status": 200,
       "contentHash": "dc2320b171a14a6b"
     },
     "statnews": {
-      "etag": "W/\"3eba7e481f4291c72d31b8688506e31a\"",
-      "lastModified": "Fri, 27 Nov 2026 16:07:33 GMT",
-      "fetchedAt": "2026-11-27T20:01:09.147Z",
+      "etag": "W/\"a8860774af58c2645e02f732724c0134\"",
+      "lastModified": "Sun, 29 Nov 2026 05:00:00 GMT",
+      "fetchedAt": "2026-11-29T19:22:45.540Z",
       "status": 200,
       "contentHash": "777af6bb04182040"
     }
