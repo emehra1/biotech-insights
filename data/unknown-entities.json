@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-11-29T19:22:56.201Z",
+  "generatedAt": "2026-12-01T00:09:09.917Z",
   "candidates": [
+    {
+      "term": "Summit",
+      "count": 3
+    },
     {
       "term": "Drug Administration",
       "count": 3
+    },
+    {
+      "term": "Keytruda",
+      "count": 2
+    },
+    {
+      "term": "Lead",
+      "count": 2
     }
   ]
 }
