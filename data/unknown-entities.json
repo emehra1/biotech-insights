@@ -1,20 +1,40 @@
 {
-  "generatedAt": "2026-12-01T00:09:09.917Z",
+  "generatedAt": "2026-12-02T09:09:40.209Z",
   "candidates": [
     {
+      "term": "Lead",
+      "count": 6
+    },
+    {
+      "term": "Intra-Cellular Therapies",
+      "count": 5
+    },
+    {
       "term": "Summit",
-      "count": 3
-    },
-    {
-      "term": "Drug Administration",
-      "count": 3
-    },
-    {
-      "term": "Keytruda",
       "count": 2
     },
     {
-      "term": "Lead",
+      "term": "Argenx",
+      "count": 2
+    },
+    {
+      "term": "Health",
+      "count": 2
+    },
+    {
+      "term": "Human Services",
+      "count": 2
+    },
+    {
+      "term": "Drug Administration",
+      "count": 2
+    },
+    {
+      "term": "Lung Cancer. To",
+      "count": 2
+    },
+    {
+      "term": "Editor",
       "count": 2
     }
   ]
