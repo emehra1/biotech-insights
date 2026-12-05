@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 2,
+  "week": "2026-W49",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "generatedAt": "2026-12-05T16:22:23.104Z",
+  "themes": {
+    "status": "ok",
+    "weeksObserved": 19,
+    "items": [
+      {
+        "label": "omics",
+        "terms": [
+          "omics",
+          "multi",
+          "lymphopoiesis"
+        ],
+        "docCount": 15,
+        "lift": 2.84,
+        "score": 5.83,
+        "itemIds": [
+          "a79cd0e424fc7161",
+          "fbbcf9b8e28e37d0",
+          "5acf9772a82d1620",
+          "34e81dca88411d73",
+          "c1292acfc9f93ffd",
+          "12a853a7d465efff",
+          "8d2593c8c9f2a0f6"
+        ]
+      },
+      {
+        "label": "lupus",
+        "terms": [
+          "lupus",
+          "gazyva"
+        ],
+        "docCount": 9,
+        "lift": 2.31,
+        "score": 3.62,
+        "itemIds": [
+          "d1cc654aba2a4e8a",
+          "aec92e59c17bdb78",
+          "db1ae8957851b0de",
+          "0c1d11a54f0bd022",
+          "765abf7c90560579",
+          "53075077b4ec47f0",
+          "22de4a0e2d5d9cb8",
+          "719bc2b03afc3af9"
+        ]
+      },
+      {
+        "label": "johnson & johnson",
+        "terms": [
+          "johnson & johnson"
+        ],
+        "docCount": 12,
+        "lift": 2.06,
+        "score": 3.61,
+        "itemIds": [
+          "c862efec9f82483d",
+          "da8521b0f2df9624",
+          "dc833145d9751c5f",
+          "d1198cd00e18c561",
+          "cfb8fbde2ee53c4b",
+          "f4fb31bdac25d77c",
+          "89230cef48582d65",
+          "227ba0db8e0e3248"
+        ]
+      },
+      {
+        "label": "population",
+        "terms": [
+          "population",
+          "sustainability"
+        ],
+        "docCount": 10,
+        "lift": 2.12,
+        "score": 3.44,
+        "itemIds": [
+          "626d3e83a8ae3ecc",
+          "f918b6c30f28b033",
+          "f3b491500bda15a5",
+          "295c405baa63318b",
+          "340c3c6850e28ef7"
+        ]
+      },
+      {
+        "label": "induced",
+        "terms": [
+          "induced",
+          "rafutrombopag",
+          "iqr 56",
+          "molecularly",
+          "astrogliosis",
+          "consequences"
+        ],
+        "docCount": 13,
+        "lift": 1.9,
+        "score": 3.33,
+        "itemIds": [
+          "963ef82d31a897f8",
+          "f8a75ee49c0dcc78",
+          "0ab906eb42b63340",
+          "7f3b45a74a6b43d1",
+          "372287a51a729883",
+          "cebf3a9fdbb14fe5"
+        ]
+      },
+      {
+        "label": "tirzepatide",
+        "terms": [
+          "tirzepatide"
+        ],
+        "docCount": 7,
+        "lift": 2.35,
+        "score": 3.26,
+        "itemIds": [
+          "6c7249a8247ece59",
+          "6733bfb6e4e1ea15",
+          "d01e4e31aeceef19",
+          "3659e1836f447085",
+          "5b607102d8aa3b79",
+          "26a195b9faf941d4"
+        ]
+      },
+      {
+        "label": "alterome therapeutics",
+        "terms": [
+          "alterome therapeutics",
+          "alterome",
+          "series"
+        ],
+        "docCount": 5,
+        "lift": 2.67,
+        "score": 3.16,
+        "itemIds": [
+          "027bd53d654acdaf",
+          "e7e86722205c12b3"
+        ]
+      },
+      {
+        "label": "positive",
+        "terms": [
+          "positive",
+          "inspire-lm",
+          "intrathecal",
+          "inspire",
+          "iqr 38",
+          "leptomeningeal"
+        ],
+        "docCount": 8,
+        "lift": 2.09,
+        "score": 3,
+        "itemIds": [
+          "05c553acb2b0391c",
+          "5d85822cb3e99686",
+          "c22222a1dbc89829",
+          "519b412d2d28723c",
+          "7e8438d385eb6886"
+        ]
+      }
+    ]
+  },
+  "tallies": {
+    "approvals": [
+      {
+        "itemId": "8e68c9facbb5b4d2",
+        "title": "A Rollover Extension Program (REP) to Evaluate the Long-term Safety and Tolerability of Open Label Iptacopan/LNP023 in Participants With Primary IgA Nephropathy"
+      },
+      {
+        "itemId": "2eb9766b24f43468",
+        "title": "The FDA’s approach to regulating generative AI in radiology remains an ‘open question’"
+      },
+      {
+        "itemId": "bb9961730e105b96",
+        "title": "A Study to Investigate the Efficacy and Safety of Belumosudil Compared With Best Available Therapy in Participants Aged 12 Years or Older With Chronic Graft-versus-host Disease"
+      },
+      {
+        "itemId": "09f76819709c53a1",
+        "title": "FDA Approves New Over-the-Counter Eye Drops for Minor Irritation"
+      },
+      {
+        "itemId": "ed5ea454a1e28db2",
+        "title": "Abbott gets FDA approval for next generation AFib Amulet 360 device"
+      },
+      {
+        "itemId": "22de4a0e2d5d9cb8",
+        "title": "Roche wins FDA approval for Gazyva to treat the most common form of lupus"
+      },
+      {
+        "itemId": "cffc07530408c7f6",
+        "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer"
+      },
+      {
+        "itemId": "227ba0db8e0e3248",
+        "title": "FDA approves first drug for CNS lymphoma"
+      },
+      {
+        "itemId": "917f15ac5c1d1930",
+        "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer"
+      },
+      {
+        "itemId": "c4c8c8adb48fa28a",
+        "title": "FDA approves Boston Scientific’s coronary disease device"
+      },
+      {
+        "itemId": "ed5ea454a1e28db2",
+        "title": "Abbott gets FDA approval for next generation AFib Amulet 360 device"
+      },
+      {
+        "itemId": "cffc07530408c7f6",
+        "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer"
+      },
+      {
+        "itemId": "22de4a0e2d5d9cb8",
+        "title": "Roche wins FDA approval for Gazyva to treat the most common form of lupus"
+      },
+      {
+        "itemId": "719bc2b03afc3af9",
+        "title": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus"
+      },
+      {
+        "itemId": "917f15ac5c1d1930",
+        "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer"
+      },
+      {
+        "itemId": "227ba0db8e0e3248",
+        "title": "FDA approves first drug for CNS lymphoma"
+      },
+      {
+        "itemId": "ed5ea454a1e28db2",
+        "title": "Abbott gets FDA approval for next generation AFib Amulet 360 device"
+      },
+      {
+        "itemId": "c4c8c8adb48fa28a",
+        "title": "FDA approves Boston Scientific’s coronary disease device"
+      },
+      {
+        "itemId": "309b20aba91c27e9",
+        "title": "After Ozempic pill relaunch, Novo snags FDA nod for higher dose in diabetes"
+      }
+    ],
+    "crls": [],
+    "readouts": {
+      "met": [],
+      "missed": [
+        "db1ae8957851b0de"
+      ],
+      "mixed": []
+    },
+    "ma": {
+      "count": 8,
+      "totalUsdM": 9050,
+      "largest": {
+        "itemId": "c862efec9f82483d",
+        "usdM": 3100
+      }
+    },
+    "financings": {
+      "count": 30,
+      "totalUsdM": 39990,
+      "byRound": {
+        "financing": 22,
+        "Series B": 4,
+        "Series C": 3,
+        "Series E": 1
+      }
+    },
+    "newPhase3": [
+      {
+        "nct": "NCT04557462",
+        "title": "A Rollover Extension Program (REP) to Evaluate the Long-term Safety and Tolerability of Open Label Iptacopan/LNP023 in Participants With Primary IgA Nephropathy",
+        "sponsor": "Novartis"
+      },
+      {
+        "nct": "NCT07890909",
+        "title": "A Phase 3b Study of Participant Experience on Povetacicept Administered Via Autoinjector as Compared to Sibeprenlimab Administered Via Prefilled Syringe",
+        "sponsor": "Vertex Pharmaceuticals"
+      },
+      {
+        "nct": "NCT07619131",
+        "title": "A Phase III Study to Assess the Effect of FDC Laroprovstat/Rosuvastatin Compared With Laroprovstat, Rosuvastatin and Placebo on LDL-C in LLT-naïve Patients.",
+        "sponsor": "AstraZeneca"
+      },
+      {
+        "nct": "NCT06452277",
+        "title": "A Study to Learn More About How Well Sevabertinib Works and How Safe it is Compared With Standard Treatment, in Participants Who Have Advanced Non-small Cell Lung Cancer (NSCLC) With Mutations of the Human Epidermal Growth Factor Receptor 2 (HER2)",
+        "sponsor": "Bayer"
+      },
+      {
+        "nct": "NCT07317934",
+        "title": "Efficacy and Safety of LX102 Gene Therapy in Patients With Neovascular Age-related Macular Degeneration (nAMD) (STELLAR)",
+        "sponsor": "Innostellar Biotherapeutics"
+      },
+      {
+        "nct": "NCT07540364",
+        "title": "A Phase 3 Study to Evaluate the Efficacy and Safety of Samelisant in Patients With Narcolepsy (AWAKE)",
+        "sponsor": "Suven Life Sciences"
+      },
+      {
+        "nct": "NCT07503444",
+        "title": "A Phase 3 Study of Fenfluramine Hydrochloride in Rett Syndrome"
+      },
+      {
+        "nct": "NCT07634471",
+        "title": "A Clinical Trial of MK-1045 and Rituximab in People With Follicular Lymphoma (MK-1045-007)"
+      },
+      {
+        "nct": "NCT07771439",
+        "title": "A Study to Investigate the Efficacy and Safety of Belumosudil Compared With Best Available Therapy in Participants Aged 12 Years or Older With Chronic Graft-versus-host Disease",
+        "sponsor": "Sanofi"
+      },
+      {
+        "nct": "NCT07258511",
+        "title": "A Study Comparing JNJ-79635322 and an Anti-B-cell Maturation Antigen (BCMA)xCD3 Bispecific Antibody in Participants With Relapsed or Refractory Multiple Myeloma",
+        "sponsor": "Johnson & Johnson"
+      },
+      {
+        "nct": "NCT07165028",
+        "title": "A Master Protocol of Multiple Agents in Adults With Metabolic Dysfunction-Associated Steatotic Liver Disease (SYNERGY-Outcomes)",
+        "sponsor": "Eli Lilly"
+      },
+      {
+        "nct": "NCT07529977",
+        "title": "Phase 3 Study to Evaluate the Efficacy and Safety of Oral Minoxidil (N1087) in Men With Androgenetic Alopecia."
+      }
+    ]
+  },
+  "topClusters": [
+    {
+      "clusterId": "c_ba0c3bf458",
+      "leadItemId": "40538c35f2b7696e",
+      "publisherCount": 3
+    },
+    {
+      "clusterId": "c_fae8c1b234",
+      "leadItemId": "f8a75ee49c0dcc78",
+      "publisherCount": 2
+    },
+    {
+      "clusterId": "c_cd1e3862b3",
+      "leadItemId": "96e827e86fb64295",
+      "publisherCount": 2
+    },
+    {
+      "clusterId": "c_0afc008114",
+      "leadItemId": "aec92e59c17bdb78",
+      "publisherCount": 2
+    },
+    {
+      "clusterId": "c_1ad29eb299",
+      "leadItemId": "41b0f427d2907c9a",
+      "publisherCount": 2
+    }
+  ],
+  "preprintShift": [
+    {
+      "term": "omics",
+      "delta": 3
+    },
+    {
+      "term": "multicentre",
+      "delta": 2.4
+    },
+    {
+      "term": "outcomes",
+      "delta": 2.3
+    },
+    {
+      "term": "multi",
+      "delta": 2.3
+    },
+    {
+      "term": "johnson & johnson",
+      "delta": 2
+    },
+    {
+      "term": "induced",
+      "delta": 1.9
+    }
+  ],
+  "degradedSources": [
+    "Fierce Biotech",
+    "Fierce Pharma",
+    "NEJM (via Europe PMC)",
+    "Cell Press (via Europe PMC)",
+    "Science journals (via Europe PMC)"
+  ],
+  "lexiconSuggestions": [
+    "omics",
+    "multi",
+    "lupus",
+    "population",
+    "induced",
+    "tirzepatide",
+    "positive",
+    "alterome",
+    "effect",
+    "surveillance"
+  ]
+}
