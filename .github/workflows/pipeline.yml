@@ -1,15 +1,15 @@
 name: Digest pipeline
 
-# Daily digest, Sunday-gated weekly rollup, build, deploy and email — all in ONE
-# workflow on purpose. Two workflows would race on the Pages deployment and both
-# push to main. And commits made with the default GITHUB_TOKEN do not trigger
-# other workflows, so a separate `on: push` deploy would simply never fire.
+# The early run builds and publishes the data. The 9 a.m. run sends the combined
+# email even if Pages is unavailable. Both runs share one concurrency group.
 
 on:
   schedule:
-    # 11:17 UTC. Off the hour deliberately: :00 is peak queue time for GitHub's
-    # scheduler and delays of tens of minutes are normal there.
-    - cron: "17 11 * * *"
+    # Give the source pipeline a head start before breakfast delivery.
+    - cron: "17 6 * * *"
+      timezone: America/New_York
+    - cron: "0 9 * * *"
+      timezone: America/New_York
   workflow_dispatch:
     inputs:
       date:
@@ -45,6 +45,7 @@ env:
 
 jobs:
   build:
+    if: github.event_name != 'schedule' || github.event.schedule == '17 6 * * *'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     outputs:
@@ -87,7 +88,7 @@ jobs:
 
       - id: when
         run: |
-          echo "dow=$(date -u +%u)" >> "$GITHUB_OUTPUT"
+          echo "dow=$(date +%u)" >> "$GITHUB_OUTPUT"
           echo "date=${{ inputs.date }}" >> "$GITHUB_OUTPUT"
 
       # The pipeline is allowed to fail without killing the deploy: a bad run
@@ -197,47 +198,23 @@ jobs:
           error_count: 20
 
   email:
-    needs: [build, deploy]
-    # Only email a digest that actually generated; a failed run stays silent
-    # rather than mailing yesterday's news as if it were today's.
-    #
-    # `!cancelled()` is load-bearing. A failed `needs` skips a job regardless of
-    # what its `if` says — the implicit success() check on needs applies unless
-    # the expression opts out — so the deploy in `needs` used to swallow the
-    # email even though this job never wanted the site to exist. Run
-    # 31104163416 generated and committed a fine digest, Pages timed out, and no
-    # email was sent. The SITE_URL below already degrades to "" for exactly that
-    # case, which is the tell that the gate was never intentional.
-    #
-    # Gated on the digest generating AND its commit landing — not on
-    # `build.result`. Every site-publishing step lives in that same job
-    # (configure-pages, `next build`, upload-pages-artifact), and all three run
-    # AFTER the commit, so gating on the job as a whole would let a Next build
-    # error suppress an email whose digest is already safely in the repo. That is
-    # the same defect as the deploy gate, one job earlier.
-    #
-    # commit_outcome is tested with `!= 'failure'` rather than `== 'success'` so
-    # the gate fails OPEN. Every bug in this file has been a silent unsent email;
-    # an `== 'success'` test against an output that ever goes missing would mute
-    # the digest forever and look like nothing was wrong.
-    #
-    # send_email is compared against both forms for the reason already documented
-    # on BTI_FORCE above: `github.event.inputs.*` is always a string, and the
-    # string "false" is truthy.
     if: >-
-      !cancelled()
-      && needs.build.outputs.digest_outcome == 'success'
-      && needs.build.outputs.commit_outcome != 'failure'
-      && (github.event_name == 'schedule'
-      || inputs.send_email == true
-      || github.event.inputs.send_email == 'true')
+      (github.event_name == 'schedule' && github.event.schedule == '0 9 * * *')
+      || (github.event_name == 'workflow_dispatch' && github.ref_name == github.event.repository.default_branch
+        && inputs.send_email == true)
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     env:
       TZ: America/New_York
     steps:
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
+      - name: Verify Vita Radar is ready for the cutover
+        run: |
+          url="https://raw.githubusercontent.com/emehra1/vita-radar/main/config/combined-digest-ready.json"
+          curl -fsS -m 15 --retry 2 "$url?run=$GITHUB_RUN_ID" |
+            jq -e '.ready == true' > /dev/null
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
@@ -251,45 +228,15 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-          # KNOWN GAP, left as-is deliberately: nothing in this job reads this.
-          # The only reader is pipeline/watchlist/index.ts, which runs inside the
-          # `build` job, so private terms have never affected anything. Moving the
-          # secret to `build` is NOT the fix — the digest it produces is committed
-          # and published to a public Pages site, so the private terms would ship
-          # in data/digests as watchHits and alert labels. Doing this properly
-          # means matching the private watchlist inside send-email.ts, over the
-          # already-built digest.
-          WATCHLIST_PRIVATE: ${{ secrets.WATCHLIST_PRIVATE }}
-          # Prefer the URL the deploy actually reported — a custom domain later
-          # cannot desync from a hand-built one. Fall back to the canonical
-          # github.io address rather than to "": this used to blank out whenever
-          # the deploy failed, removing the reader's "View on the web" link on
-          # precisely the day the email is a partial view of a digest they cannot
-          # otherwise reach. The previous deploy is still live, so the fallback
-          # resolves; it just shows yesterday's digest until Pages catches up.
-          SITE_URL: >-
-            ${{ needs.deploy.outputs.page_url
-            || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
-        run: >
-          npx tsx scripts/send-email.ts --send
-          ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
-          ${{ needs.build.outputs.weekly_outcome == 'success' && '--weekly' || '' }}
+          DIGEST_AUTOMATIC: ${{ github.event_name == 'schedule' && '1' || '' }}
+          DIGEST_DATE: ${{ inputs.date }}
+        run: node scripts/combined-digest.mjs --send ${DIGEST_DATE:+--date "$DIGEST_DATE"}
 
-      # send-email.ts stamps `emailedAt` into the digest and guards on it, but the
-      # checkout it writes to is thrown away — so in CI the guard has never been
-      # able to fire. That matters more now that a failed deploy no longer skips
-      # this job: "Re-run failed jobs" re-runs failed jobs AND their dependents,
-      # so retrying a flaky Pages deploy would mail the reader a second copy.
-      #
-      # A warning, never a failure: the mail is already sent by this point, and
-      # failing here would file a "Digest email failing" issue about an email that
-      # arrived.
-      - name: Record that the digest was emailed
-        if: success()
+      - name: Record the combined delivery
         run: >-
           bash scripts/commit-data.sh
-          "data: mark digest emailed [skip ci]"
-          warning data/digests
+          "data: mark combined digest emailed [skip ci]"
+          error data/state/combined-mail
 
       # Dead-man's switch. Every other alarm in this file shares a failure domain
       # with the thing it watches: a GitHub issue needs the workflow to run, and
@@ -385,7 +332,7 @@ jobs:
                     title: 'Site publishing failing',
                     label: 'deploy-failure',
                     detail:
-                      'the digest generated, committed and was emailed — only publishing the site failed, ' +
+                      'the digest generated and committed, but publishing the site failed, ' +
                       'so github.io is still serving the previous build. Usually transient; re-run the job',
                   };
 
