@@ -1,10 +1,6 @@
 {
-  "generatedAt": "2026-12-05T16:22:22.506Z",
+  "generatedAt": "2026-12-06T19:19:33.716Z",
   "candidates": [
-    {
-      "term": "Lead",
-      "count": 5
-    },
     {
       "term": "Health",
       "count": 2
@@ -23,6 +19,10 @@
     },
     {
       "term": "Editor",
+      "count": 2
+    },
+    {
+      "term": "P2Y12",
       "count": 2
     }
   ]
