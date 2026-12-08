@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-12-08T00:32:24.241Z",
+  "generatedAt": "2026-12-08T22:25:10.329Z",
   "candidates": [
     {
       "term": "Lead",
-      "count": 5
-    },
-    {
-      "term": "CDC-",
       "count": 3
     },
     {
@@ -14,31 +10,7 @@
       "count": 2
     },
     {
-      "term": "Lilly",
-      "count": 2
-    },
-    {
-      "term": "Ultragenyx",
-      "count": 2
-    },
-    {
-      "term": "Health",
-      "count": 2
-    },
-    {
-      "term": "Human Services",
-      "count": 2
-    },
-    {
       "term": "Drug Administration",
-      "count": 2
-    },
-    {
-      "term": "Lung Cancer. To",
-      "count": 2
-    },
-    {
-      "term": "Editor",
       "count": 2
     }
   ]
