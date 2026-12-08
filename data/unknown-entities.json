@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-06T19:19:33.716Z",
+  "generatedAt": "2026-12-08T00:32:24.241Z",
   "candidates": [
+    {
+      "term": "Lead",
+      "count": 5
+    },
+    {
+      "term": "CDC-",
+      "count": 3
+    },
+    {
+      "term": "Fabric",
+      "count": 2
+    },
+    {
+      "term": "Lilly",
+      "count": 2
+    },
+    {
+      "term": "Ultragenyx",
+      "count": 2
+    },
     {
       "term": "Health",
       "count": 2
@@ -19,10 +39,6 @@
     },
     {
       "term": "Editor",
-      "count": 2
-    },
-    {
-      "term": "P2Y12",
       "count": 2
     }
   ]
