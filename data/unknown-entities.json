@@ -1,12 +1,16 @@
 {
-  "generatedAt": "2026-12-08T22:25:10.329Z",
+  "generatedAt": "2026-12-10T01:31:48.186Z",
   "candidates": [
     {
       "term": "Lead",
-      "count": 3
+      "count": 5
     },
     {
       "term": "Fabric",
+      "count": 2
+    },
+    {
+      "term": "Health",
       "count": 2
     },
     {
