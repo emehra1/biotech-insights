@@ -1,10 +1,10 @@
 {
-  "runId": "49058529251",
-  "startedAt": "2026-12-13T02:52:56.478Z",
-  "finishedAt": "2026-12-13T02:53:30.597Z",
+  "runId": "49198649196",
+  "startedAt": "2026-12-14T02:29:37.666Z",
+  "finishedAt": "2026-12-14T02:31:59.774Z",
   "outcome": "ok",
-  "date": "2026-12-12",
-  "sourcesOk": 24,
+  "date": "2026-12-13",
+  "sourcesOk": 23,
   "sourcesTotal": 27,
-  "itemsKept": 77
+  "itemsKept": 68
 }
