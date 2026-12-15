@@ -2,15 +2,15 @@
   "version": 1,
   "entries": {
     "biopharmadive": {
-      "lastModified": "Fri, 11 Dec 2026 17:12:00 GMT",
-      "fetchedAt": "2026-12-12T04:12:29.511Z",
+      "lastModified": "Mon, 14 Dec 2026 20:05:00 GMT",
+      "fetchedAt": "2026-12-15T08:39:40.256Z",
       "status": 200,
-      "contentHash": "1a14c7104a607a47"
+      "contentHash": "6057038f7c707419"
     },
     "biorxiv": {
-      "fetchedAt": "2026-12-14T02:29:50.070Z",
+      "fetchedAt": "2026-12-15T08:39:50.656Z",
       "status": 200,
-      "contentHash": "cd5d55fdd002ac5a"
+      "contentHash": "cec75bc4a80b1e14"
     },
     "cell": {
       "fetchedAt": "2026-08-03T03:50:06.396Z",
@@ -23,22 +23,22 @@
       "contentHash": "7e8e249ef9349981"
     },
     "clinicaltrials": {
-      "etag": "\"0/0.34.1/mxitekig-gzip\"",
-      "fetchedAt": "2026-12-14T02:29:37.920Z",
+      "etag": "\"0/0.34.1/mxn3q274-gzip\"",
+      "fetchedAt": "2026-12-15T08:39:39.782Z",
       "status": 200,
-      "contentHash": "e5660ca1fb1bc482"
+      "contentHash": "130a10a0f2032534"
     },
     "endpoints": {
-      "etag": "\"19759eaa56879974744229c7af698350-gzip\"",
-      "lastModified": "Sun, 13 Dec 2026 17:46:33 GMT",
-      "fetchedAt": "2026-12-14T02:29:38.255Z",
+      "etag": "\"5ca1d0938ba60c3ad1128cc9420c3a66-gzip\"",
+      "lastModified": "Tue, 15 Dec 2026 08:36:52 GMT",
+      "fetchedAt": "2026-12-15T08:39:43.359Z",
       "status": 200,
-      "contentHash": "e9e182c5d698dc65"
+      "contentHash": "416273c77712ec9a"
     },
     "europepmc-aaas": {
-      "fetchedAt": "2026-12-14T02:31:15.087Z",
+      "fetchedAt": "2026-12-15T08:40:14.527Z",
       "status": 200,
-      "contentHash": "239e2c1e9059bff7"
+      "contentHash": "825c3c28d9d0a654"
     },
     "europepmc-aging": {
       "fetchedAt": "2026-08-07T12:00:30.224Z",
@@ -46,9 +46,9 @@
       "contentHash": "5695619d079fa2bc"
     },
     "europepmc-cellpress": {
-      "fetchedAt": "2026-12-13T02:52:58.316Z",
+      "fetchedAt": "2026-12-15T08:39:53.095Z",
       "status": 200,
-      "contentHash": "620eca461ae62a88"
+      "contentHash": "1b49982aa65e7d05"
     },
     "europepmc-clinical": {
       "fetchedAt": "2026-08-07T12:00:28.790Z",
@@ -56,24 +56,24 @@
       "contentHash": "4a320a7730d641ce"
     },
     "europepmc-jama": {
-      "fetchedAt": "2026-12-14T02:31:58.977Z",
+      "fetchedAt": "2026-12-15T08:40:46.346Z",
       "status": 200,
-      "contentHash": "b08f79b56249f11a"
+      "contentHash": "4a500bc93a984636"
     },
     "europepmc-lancet": {
-      "fetchedAt": "2026-12-14T02:31:03.251Z",
+      "fetchedAt": "2026-12-15T08:39:54.952Z",
       "status": 200,
-      "contentHash": "93f1c09467a580b4"
+      "contentHash": "7366c889da50e997"
     },
     "europepmc-nejm": {
-      "fetchedAt": "2026-12-14T02:31:46.485Z",
+      "fetchedAt": "2026-12-15T08:40:27.966Z",
       "status": 200,
-      "contentHash": "59f17878c95f2e8f"
+      "contentHash": "6a192d11e7752319"
     },
     "fda-press": {
-      "etag": "\"1797197091\"",
-      "lastModified": "Sun, 13 Dec 2026 21:24:51 GMT",
-      "fetchedAt": "2026-12-14T02:29:38.860Z",
+      "etag": "\"1797294045\"",
+      "lastModified": "Tue, 15 Dec 2026 00:20:45 GMT",
+      "fetchedAt": "2026-12-15T08:39:40.446Z",
       "status": 200,
       "contentHash": "c53378fead0318cb"
     },
@@ -92,22 +92,22 @@
       "contentHash": "8f03fa4f5e6dc755"
     },
     "jama": {
-      "etag": "\"77af96403387dd1:0\"",
+      "etag": "\"07821403387dd1:0\"",
       "lastModified": "Tue, 08 Dec 2026 16:43:28 GMT",
-      "fetchedAt": "2026-12-14T02:29:49.756Z",
+      "fetchedAt": "2026-12-15T08:39:50.337Z",
       "status": 200,
       "contentHash": "180b6418cd58b6bf"
     },
     "medrxiv": {
-      "fetchedAt": "2026-12-14T02:29:50.405Z",
+      "fetchedAt": "2026-12-15T08:39:51.020Z",
       "status": 200,
-      "contentHash": "6d00c86727707866"
+      "contentHash": "3f61ce9370b83466"
     },
     "nature": {
-      "etag": "\"5c1a9c8b5acb5c5273d5a6544f1ed3e1\"",
-      "fetchedAt": "2026-12-12T04:12:34.287Z",
+      "etag": "\"915deb0f25f230327a47455af69bb979\"",
+      "fetchedAt": "2026-12-15T08:39:42.498Z",
       "status": 200,
-      "contentHash": "04325a3c70de4ee3"
+      "contentHash": "2c3f0a5a9c6ee28c"
     },
     "nature-aging": {
       "etag": "\"751b5896b33ca1104a22c991fd308b7a\"",
@@ -116,28 +116,28 @@
       "contentHash": "fe20fd9b8c0ac020"
     },
     "nature-biomed-eng": {
-      "etag": "\"29995acc1b615b1b3a224fb9687e8c12\"",
-      "fetchedAt": "2026-12-12T04:12:37.850Z",
+      "etag": "\"0c52fd04374a4e2f62d8312642d054aa\"",
+      "fetchedAt": "2026-12-15T08:39:48.606Z",
       "status": 200,
-      "contentHash": "c994a1e821131325"
+      "contentHash": "bbd80da989c7e6ad"
     },
     "nature-biotech": {
-      "etag": "\"6bb75db9eee39ab579299f4dc8f13123\"",
-      "fetchedAt": "2026-12-10T01:31:08.953Z",
+      "etag": "\"ff11e43fd3741f0666e1a3d93f5b832e\"",
+      "fetchedAt": "2026-12-15T08:39:43.209Z",
       "status": 200,
-      "contentHash": "3442dc2b5ae727ea"
+      "contentHash": "b0a69c81562e08bd"
     },
     "nature-cancer": {
-      "etag": "\"38411e7a06ccc6b2d1b094d32eff0c06\"",
-      "fetchedAt": "2026-12-14T02:29:49.434Z",
+      "etag": "\"c66cc511533f7af067ed77ed3ca8515c\"",
+      "fetchedAt": "2026-12-15T08:39:50.031Z",
       "status": 200,
-      "contentHash": "25d367c3e11737fd"
+      "contentHash": "411b9954a86c3ff8"
     },
     "nature-cell-biol": {
-      "etag": "\"a000d2b379672669a6484aa3a0562a49\"",
-      "fetchedAt": "2026-12-12T04:12:38.566Z",
+      "etag": "\"633955002ca000902d1bca66aac6c514\"",
+      "fetchedAt": "2026-12-15T08:39:49.318Z",
       "status": 200,
-      "contentHash": "06d4c19767456db3"
+      "contentHash": "444cd45aa0b2f572"
     },
     "nature-chem-biol": {
       "etag": "\"784c27c300dd6e1466d748939d575c45\"",
@@ -146,16 +146,16 @@
       "contentHash": "32bafd538bd7a627"
     },
     "nature-genetics": {
-      "etag": "\"9e895addfc97c2d383b9c0686af6ee1e\"",
-      "fetchedAt": "2026-12-11T04:25:19.467Z",
+      "etag": "\"fe61c649bcd4f18d96e5fcb97bc17506\"",
+      "fetchedAt": "2026-12-15T08:39:45.569Z",
       "status": 200,
-      "contentHash": "2ad2e76a2e837c04"
+      "contentHash": "8126c95cc641c422"
     },
     "nature-medicine": {
-      "etag": "\"2b592286ebeb881d4dbb905f09b2ef29\"",
-      "fetchedAt": "2026-12-13T02:52:58.489Z",
+      "etag": "\"5ca3529218fcda8d099fd9094b361110\"",
+      "fetchedAt": "2026-12-15T08:39:44.146Z",
       "status": 200,
-      "contentHash": "e4f381793e0f91e5"
+      "contentHash": "3e9ebb0b7337bbd3"
     },
     "nature-metabolism": {
       "etag": "\"5bb7f9a9f3c055cdc2b9188ff47fe483\"",
@@ -164,10 +164,10 @@
       "contentHash": "b570d8d35d313e0f"
     },
     "nature-rev-drug-discovery": {
-      "etag": "\"b89ea39b5191b7e9604c603e40803115\"",
-      "fetchedAt": "2026-12-12T04:12:31.217Z",
+      "etag": "\"638c778d5e95d50d5f3c2a4d86da844d\"",
+      "fetchedAt": "2026-12-15T08:39:44.858Z",
       "status": 200,
-      "contentHash": "78ce87dcd0cae817"
+      "contentHash": "9a471e3df461bcb4"
     },
     "nejm": {
       "lastModified": "Sun, 02 Aug 2026 08:00:18 GMT",
@@ -176,17 +176,17 @@
       "contentHash": "4d83bbaab183e9ff"
     },
     "science-news": {
-      "lastModified": "Mon, 14 Dec 2026 01:31:01 GMT",
-      "fetchedAt": "2026-12-14T02:29:49.590Z",
+      "lastModified": "Tue, 15 Dec 2026 08:32:15 GMT",
+      "fetchedAt": "2026-12-15T08:39:50.176Z",
       "status": 200,
-      "contentHash": "c4066d13869ba31d"
+      "contentHash": "719adc56ccd41e7a"
     },
     "statnews": {
-      "etag": "W/\"0ae228467a83e7fb278e2454cc73e829\"",
-      "lastModified": "Mon, 14 Dec 2026 01:19:01 GMT",
-      "fetchedAt": "2026-12-14T02:29:38.586Z",
+      "etag": "W/\"7a62e0683b72c8454dacc7c7d57dce2f\"",
+      "lastModified": "Mon, 14 Dec 2026 22:32:06 GMT",
+      "fetchedAt": "2026-12-15T08:39:40.125Z",
       "status": 200,
-      "contentHash": "24ab1bf469ef4a38"
+      "contentHash": "93899dbf58f91229"
     }
   }
 }
