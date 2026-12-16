@@ -1,44 +1,20 @@
 {
-  "generatedAt": "2026-12-15T08:40:46.975Z",
+  "generatedAt": "2026-12-16T05:03:18.541Z",
   "candidates": [
     {
       "term": "Lead",
-      "count": 4
-    },
-    {
-      "term": "Drug Administration",
-      "count": 3
-    },
-    {
-      "term": "NEW ORLEANS",
-      "count": 2
-    },
-    {
-      "term": "Monday",
-      "count": 2
-    },
-    {
-      "term": "Novo Nordisk Foundation",
-      "count": 2
+      "count": 8
     },
     {
       "term": "Food",
       "count": 2
     },
     {
+      "term": "Drug Administration",
+      "count": 2
+    },
+    {
       "term": "Relay",
-      "count": 2
-    },
-    {
-      "term": "Ohio",
-      "count": 2
-    },
-    {
-      "term": "Health",
-      "count": 2
-    },
-    {
-      "term": "Alkermes",
       "count": 2
     }
   ]
