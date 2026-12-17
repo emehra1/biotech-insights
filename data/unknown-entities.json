@@ -1,20 +1,16 @@
 {
-  "generatedAt": "2026-12-16T05:03:18.541Z",
+  "generatedAt": "2026-12-17T17:14:00.347Z",
   "candidates": [
     {
       "term": "Lead",
-      "count": 8
+      "count": 9
     },
     {
-      "term": "Food",
-      "count": 2
+      "term": "Merck",
+      "count": 4
     },
     {
-      "term": "Drug Administration",
-      "count": 2
-    },
-    {
-      "term": "Relay",
+      "term": "Alkermes",
       "count": 2
     }
   ]
