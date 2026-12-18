@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-17T17:14:00.347Z",
+  "generatedAt": "2026-12-18T16:46:57.163Z",
   "candidates": [
     {
       "term": "Lead",
-      "count": 9
+      "count": 8
     },
     {
       "term": "Merck",
-      "count": 4
+      "count": 2
     },
     {
-      "term": "Alkermes",
+      "term": "Grade",
       "count": 2
     }
   ]
