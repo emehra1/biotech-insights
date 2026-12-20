@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 2,
+  "week": "2026-W51",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "generatedAt": "2026-12-20T16:09:45.554Z",
+  "themes": {
+    "status": "ok",
+    "weeksObserved": 21,
+    "items": [
+      {
+        "label": "epigenetic",
+        "terms": [
+          "epigenetic",
+          "bridging",
+          "hierarchy",
+          "determines",
+          "pouchitis",
+          "intestinal",
+          "isc",
+          "scales"
+        ],
+        "docCount": 19,
+        "lift": 4.07,
+        "score": 8.82,
+        "itemIds": [
+          "51b74e19de68aa07",
+          "98149077f96f1dd9",
+          "31a24732f685aadd",
+          "40d1c9eafff8ba81",
+          "fd78fa32e5f03951",
+          "3435ff2a79346478"
+        ]
+      },
+      {
+        "label": "sickle",
+        "terms": [
+          "sickle",
+          "sickle cell disease",
+          "scd-121",
+          "iqr 267",
+          "etavopivat",
+          "hibiscus"
+        ],
+        "docCount": 14,
+        "lift": 3.05,
+        "score": 6.02,
+        "itemIds": [
+          "ee16ed8ee5a1ab05",
+          "412a934173f7776d",
+          "6c4595bb9918202d",
+          "9c553c249df53b8f",
+          "bf796b68327011ac",
+          "21c812f8ca5e22b0"
+        ]
+      },
+      {
+        "label": "refractory",
+        "terms": [
+          "refractory",
+          "multiple myeloma",
+          "myeloma",
+          "relapsed",
+          "mosunetuzumab",
+          "celestimo",
+          "carfilzomib",
+          "anitocabtagene"
+        ],
+        "docCount": 12,
+        "lift": 2.9,
+        "score": 5.33,
+        "itemIds": [
+          "ec9f52908d743815",
+          "025f58016e270ea9",
+          "1a49395546ec0c2d",
+          "58ccda24d91d5f90",
+          "53611e6bcd8ccb88",
+          "6e8be00c60694c3f"
+        ]
+      },
+      {
+        "label": "clement therapeutics",
+        "terms": [
+          "clement therapeutics",
+          "copd",
+          "gsk",
+          "clement",
+          "stealthy"
+        ],
+        "docCount": 8,
+        "lift": 3.67,
+        "score": 5.3,
+        "itemIds": [
+          "b3428af68a2c595a",
+          "df4f4a405b8371f3"
+        ]
+      },
+      {
+        "label": "functional",
+        "terms": [
+          "functional",
+          "tspan13",
+          "organizes",
+          "epidermal",
+          "support"
+        ],
+        "docCount": 10,
+        "lift": 2.86,
+        "score": 4.8,
+        "itemIds": [
+          "25d00a7f0de8844c",
+          "99552a1654b242c6",
+          "ecc87a71346129ad",
+          "5a76bc902e05bad2",
+          "84348d37b05c3331"
+        ]
+      },
+      {
+        "label": "scale",
+        "terms": [
+          "scale",
+          "fusing",
+          "breadth",
+          "prioritizes",
+          "glaucoma",
+          "depth",
+          "edits",
+          "contexts"
+        ],
+        "docCount": 12,
+        "lift": 2.46,
+        "score": 4.5,
+        "itemIds": [
+          "4cacef1c115c7cae",
+          "692f214b57df9ba6",
+          "8634e2a89ae8c649"
+        ]
+      },
+      {
+        "label": "severe",
+        "terms": [
+          "severe"
+        ],
+        "docCount": 12,
+        "lift": 2.43,
+        "score": 4.43,
+        "itemIds": [
+          "ee16ed8ee5a1ab05",
+          "ed55409de224e07b",
+          "8e536c0ac3791602",
+          "966b6c665955786c",
+          "7c2c2dbf77524894",
+          "c6326f4bf36b6ae4",
+          "6b3321e925cfc36e"
+        ]
+      },
+      {
+        "label": "covid-19",
+        "terms": [
+          "covid-19"
+        ],
+        "docCount": 12,
+        "lift": 2.36,
+        "score": 4.28,
+        "itemIds": [
+          "9c553c249df53b8f",
+          "4e5fb30e1f034ebc",
+          "99552a1654b242c6",
+          "025f58016e270ea9",
+          "7c2c2dbf77524894",
+          "0f75fbe643b5816e"
+        ]
+      }
+    ]
+  },
+  "tallies": {
+    "approvals": [
+      {
+        "itemId": "518d23ef3ade9a7a",
+        "title": "Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder"
+      },
+      {
+        "itemId": "27623afc773fa078",
+        "title": "Lilly’s GLP-1 pill wins another FDA approval"
+      },
+      {
+        "itemId": "d78f1e2337c9115a",
+        "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older"
+      },
+      {
+        "itemId": "869fa1c9dd0c3be9",
+        "title": "FDA grants broad approval to Grail’s cancer detection blood test"
+      },
+      {
+        "itemId": "3b60e5944e2cebd0",
+        "title": "FDA approves Novartis' targeted Sjögren’s disease treatment"
+      },
+      {
+        "itemId": "6b10bdac7c8f2929",
+        "title": "FDA approves Grail's multi-cancer test"
+      },
+      {
+        "itemId": "8e536c0ac3791602",
+        "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
+      },
+      {
+        "itemId": "00c879a7118f28bb",
+        "title": "FDA Approves Novel Treatment for Chronic Hepatitis B"
+      },
+      {
+        "itemId": "46fddea213f9a964",
+        "title": "FDA Approves First Generic Hormone Therapy Patch for Women"
+      },
+      {
+        "itemId": "d78f1e2337c9115a",
+        "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older"
+      },
+      {
+        "itemId": "3b60e5944e2cebd0",
+        "title": "FDA approves Novartis' targeted Sjögren’s disease treatment"
+      },
+      {
+        "itemId": "56e58d3216966a37",
+        "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing"
+      },
+      {
+        "itemId": "d9d8dcc9310a13e0",
+        "title": "FDA approves next-generation weight loss treatment from Novo Nordisk"
+      },
+      {
+        "itemId": "d78f1e2337c9115a",
+        "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older"
+      },
+      {
+        "itemId": "56e58d3216966a37",
+        "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing"
+      },
+      {
+        "itemId": "d9d8dcc9310a13e0",
+        "title": "FDA approves next-generation weight loss treatment from Novo Nordisk"
+      },
+      {
+        "itemId": "07525d75cfac0844",
+        "title": "Novo to undercut Lilly on price with new obesity drug"
+      },
+      {
+        "itemId": "00c879a7118f28bb",
+        "title": "FDA Approves Novel Treatment for Chronic Hepatitis B"
+      },
+      {
+        "itemId": "56e58d3216966a37",
+        "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing"
+      },
+      {
+        "itemId": "d9d8dcc9310a13e0",
+        "title": "FDA approves next-generation weight loss treatment from Novo Nordisk"
+      },
+      {
+        "itemId": "00c879a7118f28bb",
+        "title": "FDA Approves Novel Treatment for Chronic Hepatitis B"
+      }
+    ],
+    "crls": [
+      {
+        "itemId": "284c779632f0f299",
+        "title": "Sarepta's muscular dystrophy win and loss; Vanda's CRL drives down stock"
+      }
+    ],
+    "readouts": {
+      "met": [
+        "23b188325f0db174"
+      ],
+      "missed": [
+        "be26000d7d1ddc89"
+      ],
+      "mixed": []
+    },
+    "ma": {
+      "count": 17,
+      "totalUsdM": 85470,
+      "largest": {
+        "itemId": "94f7cb13400b66d3",
+        "usdM": 11200
+      }
+    },
+    "financings": {
+      "count": 10,
+      "totalUsdM": 198319,
+      "byRound": {
+        "financing": 7,
+        "Series C": 2,
+        "Series A": 1
+      }
+    },
+    "newPhase3": [
+      {
+        "nct": "NCT07833202",
+        "title": "A Phase 3 Study of Sosimerasib in Combination With IN10018 Versus Standard Therapy for First Line Non-squamous Non-small Cell Lung Cancer With KRAS G12C Mutation",
+        "sponsor": "Shanghai Jeyou Pharmaceutical"
+      },
+      {
+        "nct": "NCT07931599",
+        "title": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2i), or Both",
+        "sponsor": "Novo Nordisk"
+      },
+      {
+        "nct": "NCT07850050",
+        "title": "SYNCHRONIZE®-HERA: A Study to Test Whether Survodutide Helps Women Who Are Living With Overweight or Obesity and Are Going Through or Have Finished Menopause, to Lose Weight",
+        "sponsor": "Boehringer Ingelheim"
+      },
+      {
+        "nct": "NCT07993960",
+        "title": "A Phase 3 Randomized, Double-blind, Placebo-controlled, Multicenter Study to Determine the Efficacy and Safety of Ulviprubart in the Treatment of Participants With Inclusion Body Myositis"
+      },
+      {
+        "nct": "NCT07483684",
+        "title": "A Clinical Study to Evaluate Injection TQB2102 for the Treatment of Patients With HER2 IHC3+ Advanced Colorectal Cancer Who Progressed After Treatment With Oxaliplatin, Irinotecan and Fluoropyrimidine-Based Drugs",
+        "sponsor": "Chia Tai Tianqing Pharmaceutical"
+      },
+      {
+        "nct": "NCT07996521",
+        "title": "A Phase III Study of HS-20093 Injection in Combination With Adebrelimab Versus Tislelizumab in Combination With Chemotherapy as First-line Treatment in Patients With Advanced or Metastatic Non-Squamous Non-Small Cell Lung Cancer Without Actionable Genomic Alterations"
+      },
+      {
+        "nct": "NCT07838506",
+        "title": "Phase 3, Multi-Center, Randomized, Double-Masked, Placebo-Controlled Study Assessing the Safety and Efficacy of Urcosimod Ophthalmic Solution in Participants With Neuropathic Corneal Pain (NCP).",
+        "sponsor": "Okyo Pharma"
+      },
+      {
+        "nct": "NCT07996404",
+        "title": "A Phase 3 Study of the Efficacy and Safety of TLC599 in Subjects With Knee Osteoarthritis"
+      },
+      {
+        "nct": "NCT07190209",
+        "title": "Efficacy, Safety, and Tolerability Study of Lunsekimig Compared With Placebo in Adult Participants With Inadequately Controlled Chronic Obstructive Pulmonary Disease (COPD) Characterized by an Eosinophilic Phenotype",
+        "sponsor": "Sanofi"
+      },
+      {
+        "nct": "NCT07662135",
+        "title": "A Phase III Study to Investigate the Efficacy and Safety of Elecoglipron Compared With Placebo in Adults With Type 2 Diabetes Mellitus and Impaired Renal Function on Background Dapagliflozin",
+        "sponsor": "AstraZeneca"
+      },
+      {
+        "nct": "NCT07863193",
+        "title": "Phase 3 Study of Denifanstat in Participants With Moderate to Severe Acne (AURORA)",
+        "sponsor": "Sagimet Biosciences"
+      },
+      {
+        "nct": "NCT07223944",
+        "title": "A Gaucher Disease Gene Therapy Trial With FLT201",
+        "sponsor": "Spur Therapeutics"
+      }
+    ]
+  },
+  "topClusters": [
+    {
+      "clusterId": "c_06eef86362",
+      "leadItemId": "1a49395546ec0c2d",
+      "publisherCount": 3
+    },
+    {
+      "clusterId": "c_06eef86362",
+      "leadItemId": "1a49395546ec0c2d",
+      "publisherCount": 3
+    },
+    {
+      "clusterId": "c_06eef86362",
+      "leadItemId": "1a49395546ec0c2d",
+      "publisherCount": 3
+    },
+    {
+      "clusterId": "c_06eef86362",
+      "leadItemId": "1a49395546ec0c2d",
+      "publisherCount": 3
+    },
+    {
+      "clusterId": "c_b9d69479b9",
+      "leadItemId": "c65049cadf4df464",
+      "publisherCount": 2
+    }
+  ],
+  "preprintShift": [
+    {
+      "term": "epigenetic",
+      "delta": 3.7
+    },
+    {
+      "term": "sickle",
+      "delta": 2.5
+    },
+    {
+      "term": "mrna",
+      "delta": 2.5
+    },
+    {
+      "term": "randomized",
+      "delta": 2.5
+    },
+    {
+      "term": "glp-1",
+      "delta": 2.4
+    },
+    {
+      "term": "multi",
+      "delta": 2.2
+    }
+  ],
+  "degradedSources": [
+    "Fierce Biotech",
+    "Fierce Pharma",
+    "Cell Press (via Europe PMC)",
+    "The Lancet (via Europe PMC)",
+    "Science journals (via Europe PMC)",
+    "NEJM (via Europe PMC)",
+    "JAMA specialty journals (via Europe PMC)",
+    "FDA Press Announcements",
+    "ClinicalTrials.gov"
+  ],
+  "lexiconSuggestions": [
+    "epigenetic",
+    "sickle",
+    "refractory",
+    "functional",
+    "scale",
+    "severe",
+    "myeloma",
+    "promise",
+    "exagamglogene",
+    "autotemcel"
+  ]
+}
