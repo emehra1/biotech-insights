@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-12-20T16:09:44.996Z",
+  "generatedAt": "2026-12-21T20:15:01.344Z",
   "candidates": [
     {
+      "term": "Lead",
+      "count": 6
+    },
+    {
       "term": "Drug Administration",
+      "count": 3
+    },
+    {
+      "term": "Intra-Cellular Therapies",
+      "count": 3
+    },
+    {
+      "term": "Health Care",
       "count": 2
     }
   ]
