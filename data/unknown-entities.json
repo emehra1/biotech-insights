@@ -1,20 +1,28 @@
 {
-  "generatedAt": "2026-12-21T20:15:01.344Z",
+  "generatedAt": "2026-12-22T17:59:22.528Z",
   "candidates": [
     {
       "term": "Lead",
-      "count": 6
-    },
-    {
-      "term": "Drug Administration",
       "count": 3
     },
     {
-      "term": "Intra-Cellular Therapies",
-      "count": 3
+      "term": "STAT",
+      "count": 2
     },
     {
       "term": "Health Care",
+      "count": 2
+    },
+    {
+      "term": "Cardiac Surgery. To",
+      "count": 2
+    },
+    {
+      "term": "Editor",
+      "count": 2
+    },
+    {
+      "term": "Intra-Cellular Therapies",
       "count": 2
     }
   ]
