@@ -1,18 +1,6 @@
 {
-  "generatedAt": "2026-12-22T17:59:22.528Z",
+  "generatedAt": "2026-12-23T17:54:46.000Z",
   "candidates": [
-    {
-      "term": "Lead",
-      "count": 3
-    },
-    {
-      "term": "STAT",
-      "count": 2
-    },
-    {
-      "term": "Health Care",
-      "count": 2
-    },
     {
       "term": "Cardiac Surgery. To",
       "count": 2
@@ -22,7 +10,11 @@
       "count": 2
     },
     {
-      "term": "Intra-Cellular Therapies",
+      "term": "Lead",
+      "count": 2
+    },
+    {
+      "term": "Vaccine",
       "count": 2
     }
   ]
