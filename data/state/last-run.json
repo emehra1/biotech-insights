@@ -1,11 +1,10 @@
 {
-  "runId": "52144437942",
-  "startedAt": "2026-12-27T17:24:05.698Z",
-  "finishedAt": "2026-12-27T17:24:52.595Z",
-  "outcome": "unusable",
-  "message": "only 13/27 sources healthy, 58 items kept",
-  "date": "2026-12-27",
-  "sourcesOk": 13,
+  "runId": "52389422507",
+  "startedAt": "2026-12-28T21:30:13.475Z",
+  "finishedAt": "2026-12-28T21:31:03.268Z",
+  "outcome": "ok",
+  "date": "2026-12-28",
+  "sourcesOk": 14,
   "sourcesTotal": 27,
-  "itemsKept": 58
+  "itemsKept": 57
 }
