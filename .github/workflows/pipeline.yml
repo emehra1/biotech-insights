@@ -1,14 +1,16 @@
 name: Digest pipeline
 
-# The early run builds and publishes the data. The 9 a.m. run sends the combined
-# email even if Pages is unavailable. Both runs share one concurrency group.
+# Builds and publishes the Biotech Insights data and GitHub Pages site well
+# ahead of the 8:00 a.m. Eastern combined email (which runs in its own workflow,
+# combined-email.yml, so slow Pages deploys never delay breakfast delivery).
 
 on:
   schedule:
-    # Give the source pipeline a head start before breakfast delivery.
-    - cron: "17 6 * * *"
+    # Run overnight with a pre-dawn catch-up so GitHub cron lag never delays
+    # today's data past the 8:00 a.m. Eastern email. run.ts is idempotent per day.
+    - cron: "23 2 * * *"
       timezone: America/New_York
-    - cron: "0 9 * * *"
+    - cron: "37 5 * * *"
       timezone: America/New_York
   workflow_dispatch:
     inputs:
@@ -16,10 +18,6 @@ on:
         description: "YYYY-MM-DD (blank = today)"
         type: string
         required: false
-      send_email:
-        description: "Send the email"
-        type: boolean
-        default: false
       force:
         description: "Regenerate an existing digest"
         type: boolean
@@ -45,7 +43,6 @@ env:
 
 jobs:
   build:
-    if: github.event_name != 'schedule' || github.event.schedule == '17 6 * * *'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     outputs:
@@ -197,77 +194,8 @@ jobs:
         with:
           error_count: 20
 
-  email:
-    if: >-
-      (github.event_name == 'schedule' && github.event.schedule == '0 9 * * *')
-      || (github.event_name == 'workflow_dispatch' && github.ref_name == github.event.repository.default_branch
-        && inputs.send_email == true)
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    env:
-      TZ: America/New_York
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          ref: ${{ github.ref_name }}
-      - name: Verify Vita Radar is ready for the cutover
-        run: |
-          url="https://raw.githubusercontent.com/emehra1/vita-radar/main/config/combined-digest-ready.json"
-          curl -fsS -m 15 --retry 2 "$url?run=$GITHUB_RUN_ID" |
-            jq -e '.ready == true' > /dev/null
-      - uses: actions/setup-node@v7
-        with:
-          node-version-file: .nvmrc
-          cache: npm
-      - run: npm ci
-      - name: Send digest
-        env:
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
-          MAIL_FROM: ${{ secrets.MAIL_FROM }}
-          MAIL_TO: ${{ secrets.MAIL_TO }}
-          DIGEST_AUTOMATIC: ${{ github.event_name == 'schedule' && '1' || '' }}
-          DIGEST_DATE: ${{ inputs.date }}
-        run: node scripts/combined-digest.mjs --send ${DIGEST_DATE:+--date "$DIGEST_DATE"}
-
-      - name: Record the combined delivery
-        run: >-
-          bash scripts/commit-data.sh
-          "data: mark combined digest emailed [skip ci]"
-          error data/state/combined-mail
-
-      # Dead-man's switch. Every other alarm in this file shares a failure domain
-      # with the thing it watches: a GitHub issue needs the workflow to run, and
-      # the "email failing" report needs the email job to be reached at all. If
-      # the schedule is silently dropped, the repo's cron is auto-disabled after
-      # 60 days, or the runner never starts, nothing here fires and the silence
-      # is indistinguishable from a quiet news day.
-      #
-      # So the last word belongs to somebody else's infrastructure: ping on
-      # success, and if no ping lands inside the grace window healthchecks.io
-      # emails a human. No-ops until HEALTHCHECK_URL is set, so this is inert
-      # until the check exists. Never fails the job — a monitoring call that
-      # can break a delivered digest is worse than no monitoring.
-      - name: Ping dead-man's switch
-        if: success()
-        continue-on-error: true
-        env:
-          HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
-        run: |
-          if [ -z "${HEALTHCHECK_URL:-}" ]; then
-            echo "HEALTHCHECK_URL unset - skipping (see README: Monitoring)."
-            exit 0
-          fi
-          curl -fsS -m 10 --retry 3 --retry-delay 2 \
-            "${HEALTHCHECK_URL}?rid=${GITHUB_RUN_ID}" \
-            && echo "pinged" || echo "ping failed (ignored)"
-
   report-failure:
-    # `email` is in needs so a broken SMTP config is reported too — previously a
-    # send failure was silent, which is the one failure the reader notices.
-    needs: [build, deploy, email]
+    needs: [build, deploy]
     # commit_outcome is tested explicitly. The commit step is now
     # `continue-on-error` so a failed data push cannot skip the site publish,
     # which means `build.result` stays 'success' through exactly the failure
@@ -278,8 +206,7 @@ jobs:
       && (needs.build.result == 'failure'
       || needs.build.outputs.digest_outcome == 'failure'
       || needs.build.outputs.commit_outcome == 'failure'
-      || needs.deploy.result == 'failure'
-      || needs.email.result == 'failure')
+      || needs.deploy.result == 'failure')
     runs-on: ubuntu-latest
     permissions:
       issues: write
@@ -293,25 +220,14 @@ jobs:
           DIGEST_OUTCOME: ${{ needs.build.outputs.digest_outcome }}
           COMMIT_OUTCOME: ${{ needs.build.outputs.commit_outcome }}
           DEPLOY_RESULT: ${{ needs.deploy.result }}
-          EMAIL_RESULT: ${{ needs.email.result }}
         with:
           script: |
             const url = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
-            const { BUILD_RESULT, DIGEST_OUTCOME, COMMIT_OUTCOME, DEPLOY_RESULT, EMAIL_RESULT } =
+            const { BUILD_RESULT, DIGEST_OUTCOME, COMMIT_OUTCOME, DEPLOY_RESULT } =
               process.env;
 
-            // Three different failures with three different urgencies, which used
-            // to share one "Digest pipeline failing" issue. That is how you train
-            // yourself to ignore the alert that matters: run 31104163416 built a
-            // perfectly good digest, timed out waiting for Pages, and filed the
-            // digest alarm anyway.
-            //
-            // Note the ordering. A digest that never generated is the only one
-            // that costs the reader content; everything else is a publishing
-            // problem, and the reader still got their email.
             const contentBroke =
               DIGEST_OUTCOME === 'failure' || COMMIT_OUTCOME === 'failure';
-            const emailBroke = EMAIL_RESULT === 'failure';
 
             const { title, label, detail } = contentBroke
               ? {
@@ -322,19 +238,13 @@ jobs:
                       ? 'the digest did not generate — today has no new content'
                       : 'the digest generated but its commit could not be pushed, so nothing downstream can read it',
                 }
-              : emailBroke
-                ? {
-                    title: 'Digest email failing',
-                    label: 'email-failure',
-                    detail: 'the digest generated and committed, but the email failed to send',
-                  }
-                : {
-                    title: 'Site publishing failing',
-                    label: 'deploy-failure',
-                    detail:
-                      'the digest generated and committed, but publishing the site failed, ' +
-                      'so github.io is still serving the previous build. Usually transient; re-run the job',
-                  };
+              : {
+                  title: 'Site publishing failing',
+                  label: 'deploy-failure',
+                  detail:
+                    'the digest generated and committed, but publishing the site failed, ' +
+                    'so github.io is still serving the previous build. Usually transient; re-run the job',
+                };
 
             const body = [
               `Run failed: ${url}`,
@@ -347,7 +257,6 @@ jobs:
               `| digest | ${DIGEST_OUTCOME || 'n/a'} |`,
               `| data commit | ${COMMIT_OUTCOME || 'n/a'} |`,
               `| pages deploy | ${DEPLOY_RESULT} |`,
-              `| email | ${EMAIL_RESULT} |`,
             ].join('\n');
 
             const { data: issues } = await github.rest.issues.listForRepo({

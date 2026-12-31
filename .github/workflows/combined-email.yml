@@ -1,0 +1,176 @@
+name: Combined daily email
+
+# Dedicated delivery workflow for the 8:00 a.m. Eastern combined briefing.
+#
+# Separated from pipeline.yml on purpose:
+#   1. Its own concurrency group ensures Next.js builds or slow GitHub Pages
+#      deploys can never block morning delivery.
+#   2. Scheduled runs fire off the hour at 7:13 a.m. ET and sleep until exactly
+#      08:00:00 ET, absorbing normal 5-45 minute GitHub Actions cron jitter.
+#   3. An idempotent 8:23 a.m. ET catch-up covers dropped crons; once today's
+#      receipt exists under data/state/combined-mail/, duplicate runs exit fast.
+#   4. External precision triggers (e.g., cron-job.org or Cloudflare Worker) can
+#      POST workflow_dispatch with wait_for_target=true at ~7:56 a.m. ET to
+#      bypass GitHub Actions' cron queue completely.
+
+on:
+  schedule:
+    - cron: "13 7 * * *"
+      timezone: America/New_York
+    - cron: "23 8 * * *"
+      timezone: America/New_York
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "YYYY-MM-DD (blank = today)"
+        type: string
+        required: false
+      wait_for_target:
+        description: "Wait until 8:00 a.m. Eastern before sending (if started between 7:05 and 8:00 a.m. ET)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write # commit receipt (and fallback digest if overnight build missed)
+  issues: write # failure reporting
+
+concurrency:
+  group: combined-email
+  cancel-in-progress: false
+
+env:
+  TZ: America/New_York
+
+jobs:
+  email:
+    if: >-
+      github.event_name == 'schedule'
+      || (github.event_name == 'workflow_dispatch'
+        && github.ref_name == github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    # Accommodates up to ~48m precision wait when the 7:13 a.m. ET cron starts on time.
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+
+      - id: target
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+          IS_SCHEDULED: ${{ github.event_name == 'schedule' && '1' || '' }}
+        run: |
+          day="${INPUT_DATE:-$(date +%F)}"
+          hour="$(date +%H)"
+          echo "date=${day}" >> "$GITHUB_OUTPUT"
+          if [ -f "data/state/combined-mail/${day}.json" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Combined digest already sent for ${day}; exiting early."
+          elif [ "$IS_SCHEDULED" = "1" ] && [ "$((10#$hour))" -lt 7 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Skipping delayed scheduled trigger at ${hour}:xx Eastern (before 7:00 a.m. window)."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify Vita Radar is ready for the cutover
+        if: steps.target.outputs.skip != 'true'
+        run: |
+          url="https://raw.githubusercontent.com/emehra1/vita-radar/main/config/combined-digest-ready.json"
+          curl -fsS -m 15 --retry 2 "$url?run=$GITHUB_RUN_ID" |
+            jq -e '.ready == true' > /dev/null
+
+      - uses: actions/setup-node@v7
+        if: steps.target.outputs.skip != 'true'
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - if: steps.target.outputs.skip != 'true'
+        run: npm ci
+
+      # Safety net: if both overnight build crons (2:23 a.m. and 5:37 a.m. ET)
+      # were delayed or dropped by GitHub, build today's digest right here so the
+      # 8:00 a.m. email still carries fresh content rather than yesterday's.
+      - name: Build today's Biotech Insights digest if missing
+        if: steps.target.outputs.skip != 'true'
+        continue-on-error: true
+        env:
+          TARGET_DATE: ${{ steps.target.outputs.date }}
+        run: |
+          year="${TARGET_DATE:0:4}"
+          if [ -f "data/digests/${year}/${TARGET_DATE}.json" ]; then
+            echo "Today's Biotech Insights digest is already committed."
+            exit 0
+          fi
+          echo "Today's digest missing at email time; generating now."
+          npx tsx pipeline/run.ts --date "$TARGET_DATE" --summary "$GITHUB_STEP_SUMMARY"
+          bash scripts/commit-data.sh \
+            "data: digest ${TARGET_DATE} [skip ci]" \
+            warning data .cache/http-meta.json
+
+      - name: Send combined digest at 8:00 a.m. Eastern
+        if: steps.target.outputs.skip != 'true'
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          DIGEST_AUTOMATIC: ${{ github.event_name == 'schedule' && '1' || '' }}
+          DIGEST_DATE: ${{ inputs.date }}
+          WAIT_FOR_TARGET: ${{ (github.event_name == 'schedule' || inputs.wait_for_target == true || inputs.wait_for_target == 'true') && '08:00' || '' }}
+        run: >-
+          node scripts/combined-digest.mjs --send
+          ${DIGEST_DATE:+--date "$DIGEST_DATE"}
+          ${WAIT_FOR_TARGET:+--wait-until "$WAIT_FOR_TARGET"}
+
+      - name: Record the combined delivery
+        if: steps.target.outputs.skip != 'true'
+        run: >-
+          bash scripts/commit-data.sh
+          "data: mark combined digest emailed [skip ci]"
+          warning data/state/combined-mail
+
+      - name: Ping dead-man's switch
+        if: success() && steps.target.outputs.skip != 'true'
+        continue-on-error: true
+        env:
+          HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
+        run: |
+          if [ -z "${HEALTHCHECK_URL:-}" ]; then
+            echo "HEALTHCHECK_URL unset - skipping (see README: Monitoring)."
+            exit 0
+          fi
+          curl -fsS -m 10 --retry 3 --retry-delay 2 \
+            "${HEALTHCHECK_URL}?rid=${GITHUB_RUN_ID}" \
+            && echo "pinged" || echo "ping failed (ignored)"
+
+  report-failure:
+    needs: [email]
+    if: "!cancelled() && needs.email.result == 'failure'"
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - uses: actions/github-script@v9
+        with:
+          script: |
+            const url = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const title = 'Digest email failing';
+            const label = 'email-failure';
+            const body = [
+              `Run failed: ${url}`,
+              '',
+              '**Diagnosis:** the 8:00 a.m. Eastern combined digest email failed to send.',
+            ].join('\n');
+
+            const { data: issues } = await github.rest.issues.listForRepo({
+              ...context.repo, state: 'open', labels: label,
+            });
+            if (issues.length > 0 && issues[0]) {
+              await github.rest.issues.createComment({ ...context.repo, issue_number: issues[0].number, body });
+            } else {
+              await github.rest.issues.create({ ...context.repo, title, body, labels: [label] });
+            }
