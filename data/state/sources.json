@@ -1,6 +1,6 @@
 {
   "endpoints": {
-    "lastSuccessAt": "2026-12-30T23:17:18.959Z",
+    "lastSuccessAt": "2026-12-31T15:29:46.576Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       24,
@@ -37,9 +37,8 @@
   },
   "fierce-biotech": {
     "lastSuccessAt": "2026-12-08T00:31:48.873Z",
-    "consecutiveFailures": 22,
+    "consecutiveFailures": 23,
     "recentCounts": [
-      25,
       0,
       24,
       25,
@@ -68,14 +67,14 @@
       0,
       0,
       0,
+      0,
       0
     ]
   },
   "fierce-pharma": {
     "lastSuccessAt": "2026-12-08T00:31:55.340Z",
-    "consecutiveFailures": 22,
+    "consecutiveFailures": 23,
     "recentCounts": [
-      25,
       0,
       20,
       24,
@@ -104,11 +103,12 @@
       0,
       0,
       0,
+      0,
       0
     ]
   },
   "statnews": {
-    "lastSuccessAt": "2026-12-30T23:17:19.061Z",
+    "lastSuccessAt": "2026-12-31T15:29:46.886Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       20,
@@ -144,7 +144,7 @@
     ]
   },
   "biopharmadive": {
-    "lastSuccessAt": "2026-12-30T23:17:19.125Z",
+    "lastSuccessAt": "2026-12-31T15:29:46.802Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       10,
@@ -180,10 +180,9 @@
     ]
   },
   "fda-press": {
-    "lastSuccessAt": "2026-12-29T18:50:50.619Z",
-    "consecutiveFailures": 1,
+    "lastSuccessAt": "2026-12-31T15:29:46.996Z",
+    "consecutiveFailures": 0,
     "recentCounts": [
-      20,
       20,
       20,
       20,
@@ -212,11 +211,12 @@
       20,
       20,
       20,
-      0
+      0,
+      20
     ]
   },
   "nature": {
-    "lastSuccessAt": "2026-12-30T23:17:19.520Z",
+    "lastSuccessAt": "2026-12-31T15:29:49.205Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       75,
@@ -242,17 +242,17 @@
       75,
       75,
       75,
+      0,
+      0,
+      0,
+      0,
       75,
-      0,
-      0,
-      0,
-      0,
       75,
       75
     ]
   },
   "nature-biotech": {
-    "lastSuccessAt": "2026-12-30T23:17:20.226Z",
+    "lastSuccessAt": "2026-12-31T15:29:47.075Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       8,
@@ -277,18 +277,18 @@
       8,
       8,
       8,
+      0,
+      0,
+      0,
+      0,
+      0,
       8,
-      0,
-      0,
-      0,
-      0,
-      0,
       8,
       8
     ]
   },
   "nature-medicine": {
-    "lastSuccessAt": "2026-12-30T23:17:20.937Z",
+    "lastSuccessAt": "2026-12-31T15:29:47.782Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       8,
@@ -314,17 +314,17 @@
       8,
       8,
       8,
+      0,
+      0,
+      0,
+      0,
       8,
-      0,
-      0,
-      0,
-      0,
       8,
       8
     ]
   },
   "nature-rev-drug-discovery": {
-    "lastSuccessAt": "2026-12-30T23:17:23.071Z",
+    "lastSuccessAt": "2026-12-31T15:29:48.488Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       8,
@@ -350,17 +350,17 @@
       8,
       8,
       8,
+      0,
+      0,
+      0,
+      0,
       8,
-      0,
-      0,
-      0,
-      0,
       8,
       8
     ]
   },
   "science-news": {
-    "lastSuccessAt": "2026-12-30T23:17:23.843Z",
+    "lastSuccessAt": "2026-12-31T15:29:54.716Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       10,
@@ -426,7 +426,7 @@
     ]
   },
   "jama": {
-    "lastSuccessAt": "2026-12-30T23:17:24.485Z",
+    "lastSuccessAt": "2026-12-31T15:29:54.912Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       25,
@@ -462,7 +462,7 @@
     ]
   },
   "biorxiv": {
-    "lastSuccessAt": "2026-12-30T23:17:25.100Z",
+    "lastSuccessAt": "2026-12-31T15:29:55.805Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       30,
@@ -498,7 +498,7 @@
     ]
   },
   "medrxiv": {
-    "lastSuccessAt": "2026-12-30T23:17:25.112Z",
+    "lastSuccessAt": "2026-12-31T15:29:55.549Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       30,
@@ -549,10 +549,9 @@
     ]
   },
   "clinicaltrials": {
-    "lastSuccessAt": "2026-12-30T23:17:18.821Z",
+    "lastSuccessAt": "2026-12-31T15:29:46.470Z",
     "consecutiveFailures": 0,
     "recentCounts": [
-      0,
       40,
       40,
       40,
@@ -581,7 +580,8 @@
       0,
       40,
       40,
-      25
+      25,
+      0
     ]
   },
   "europepmc-clinical": {
@@ -596,7 +596,7 @@
     ]
   },
   "nature-genetics": {
-    "lastSuccessAt": "2026-12-30T23:17:22.358Z",
+    "lastSuccessAt": "2026-12-31T15:29:49.905Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       8,
@@ -621,18 +621,18 @@
       8,
       8,
       8,
+      0,
+      0,
+      0,
+      0,
+      0,
       8,
-      0,
-      0,
-      0,
-      0,
-      0,
       8,
       8
     ]
   },
   "nature-aging": {
-    "lastSuccessAt": "2026-12-30T23:17:21.646Z",
+    "lastSuccessAt": "2026-12-31T15:29:52.856Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       8,
@@ -657,18 +657,18 @@
       8,
       8,
       8,
+      0,
+      0,
+      0,
+      0,
+      0,
       8,
-      0,
-      0,
-      0,
-      0,
-      0,
       8,
       8
     ]
   },
   "nature-metabolism": {
-    "lastSuccessAt": "2026-12-30T23:17:23.785Z",
+    "lastSuccessAt": "2026-12-31T15:29:53.564Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       8,
@@ -693,18 +693,18 @@
       8,
       8,
       8,
+      0,
+      0,
+      0,
+      0,
+      0,
       8,
-      0,
-      0,
-      0,
-      0,
-      0,
       8,
       8
     ]
   },
   "nature-chem-biol": {
-    "lastSuccessAt": "2026-12-30T23:17:24.495Z",
+    "lastSuccessAt": "2026-12-31T15:29:54.271Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       8,
@@ -729,18 +729,18 @@
       8,
       8,
       8,
+      0,
+      0,
+      0,
+      0,
+      0,
       8,
-      0,
-      0,
-      0,
-      0,
-      0,
       8,
       8
     ]
   },
   "nature-biomed-eng": {
-    "lastSuccessAt": "2026-12-30T23:17:25.205Z",
+    "lastSuccessAt": "2026-12-31T15:29:54.988Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       8,
@@ -766,17 +766,17 @@
       8,
       8,
       8,
+      0,
+      0,
+      0,
+      0,
       8,
-      0,
-      0,
-      0,
-      0,
       8,
       8
     ]
   },
   "nature-cell-biol": {
-    "lastSuccessAt": "2026-12-30T23:17:25.915Z",
+    "lastSuccessAt": "2026-12-31T15:29:55.691Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       8,
@@ -802,17 +802,17 @@
       8,
       8,
       8,
+      0,
+      0,
+      0,
+      0,
       8,
-      0,
-      0,
-      0,
-      0,
       8,
       8
     ]
   },
   "nature-cancer": {
-    "lastSuccessAt": "2026-12-30T23:17:28.989Z",
+    "lastSuccessAt": "2026-12-31T15:29:56.629Z",
     "consecutiveFailures": 0,
     "recentCounts": [
       8,
@@ -838,20 +838,19 @@
       8,
       8,
       8,
+      0,
+      0,
+      0,
+      0,
       8,
-      0,
-      0,
-      0,
-      0,
       8,
       8
     ]
   },
   "europepmc-cellpress": {
-    "lastSuccessAt": "2026-12-30T23:17:20.219Z",
+    "lastSuccessAt": "2026-12-31T15:29:47.958Z",
     "consecutiveFailures": 0,
     "recentCounts": [
-      70,
       62,
       0,
       75,
@@ -880,14 +879,14 @@
       58,
       58,
       56,
-      67
+      67,
+      65
     ]
   },
   "europepmc-lancet": {
-    "lastSuccessAt": "2026-12-30T23:17:21.768Z",
+    "lastSuccessAt": "2026-12-31T15:29:50.266Z",
     "consecutiveFailures": 0,
     "recentCounts": [
-      31,
       36,
       43,
       45,
@@ -916,14 +915,14 @@
       25,
       24,
       21,
-      18
+      18,
+      14
     ]
   },
   "europepmc-aaas": {
-    "lastSuccessAt": "2026-12-30T23:17:23.184Z",
+    "lastSuccessAt": "2026-12-31T15:29:54.505Z",
     "consecutiveFailures": 0,
     "recentCounts": [
-      81,
       81,
       0,
       80,
@@ -952,14 +951,14 @@
       81,
       81,
       79,
-      79
+      79,
+      73
     ]
   },
   "europepmc-nejm": {
-    "lastSuccessAt": "2026-12-30T23:17:24.352Z",
+    "lastSuccessAt": "2026-12-31T15:29:55.680Z",
     "consecutiveFailures": 0,
     "recentCounts": [
-      2,
       1,
       2,
       3,
@@ -988,14 +987,14 @@
       3,
       2,
       2,
+      0,
       0
     ]
   },
   "europepmc-jama": {
-    "lastSuccessAt": "2026-12-30T23:17:25.791Z",
+    "lastSuccessAt": "2026-12-31T15:29:59.112Z",
     "consecutiveFailures": 0,
     "recentCounts": [
-      23,
       17,
       21,
       28,
@@ -1024,7 +1023,8 @@
       23,
       23,
       21,
-      21
+      21,
+      25
     ]
   }
 }

@@ -8,9 +8,9 @@
       "contentHash": "d49f5ff3d8a86f52"
     },
     "biorxiv": {
-      "fetchedAt": "2026-12-30T23:17:25.091Z",
+      "fetchedAt": "2026-12-31T15:29:55.799Z",
       "status": 200,
-      "contentHash": "b51e0a151dad25e9"
+      "contentHash": "2740f30924407d49"
     },
     "cell": {
       "fetchedAt": "2026-08-03T03:50:06.396Z",
@@ -24,21 +24,21 @@
     },
     "clinicaltrials": {
       "etag": "\"7ab72e0/0.34.1/my8jbuyw-gzip\"",
-      "fetchedAt": "2026-12-30T23:17:18.817Z",
+      "fetchedAt": "2026-12-31T15:29:46.467Z",
       "status": 200,
-      "contentHash": "79f508ebfd354753"
+      "contentHash": "e5660ca1fb1bc482"
     },
     "endpoints": {
-      "etag": "\"f307725e33f08f3c6762e347b52493e5-gzip\"",
-      "lastModified": "Wed, 30 Dec 2026 20:11:10 GMT",
-      "fetchedAt": "2026-12-30T23:17:18.946Z",
+      "etag": "\"13360a39344d6449190e37e0afbb8fb9-gzip\"",
+      "lastModified": "Thu, 31 Dec 2026 14:12:16 GMT",
+      "fetchedAt": "2026-12-31T15:29:46.558Z",
       "status": 200,
-      "contentHash": "67dd0839448668b6"
+      "contentHash": "cd89d61b31e3cb29"
     },
     "europepmc-aaas": {
-      "fetchedAt": "2026-12-30T23:17:23.177Z",
+      "fetchedAt": "2026-12-31T15:29:54.495Z",
       "status": 200,
-      "contentHash": "cb550f12846cf61f"
+      "contentHash": "65ebe508a73de29f"
     },
     "europepmc-aging": {
       "fetchedAt": "2026-08-07T12:00:30.224Z",
@@ -46,9 +46,9 @@
       "contentHash": "5695619d079fa2bc"
     },
     "europepmc-cellpress": {
-      "fetchedAt": "2026-12-30T23:17:20.210Z",
+      "fetchedAt": "2026-12-31T15:29:47.951Z",
       "status": 200,
-      "contentHash": "650aa2fc2654810c"
+      "contentHash": "a624099360fd0119"
     },
     "europepmc-clinical": {
       "fetchedAt": "2026-08-07T12:00:28.790Z",
@@ -56,24 +56,24 @@
       "contentHash": "4a320a7730d641ce"
     },
     "europepmc-jama": {
-      "fetchedAt": "2026-12-30T23:17:25.787Z",
+      "fetchedAt": "2026-12-31T15:29:59.106Z",
       "status": 200,
-      "contentHash": "1df1f85594f5564f"
+      "contentHash": "a7e513d2fb41f4df"
     },
     "europepmc-lancet": {
-      "fetchedAt": "2026-12-30T23:17:21.763Z",
+      "fetchedAt": "2026-12-31T15:29:50.262Z",
       "status": 200,
-      "contentHash": "8c856c5352603310"
+      "contentHash": "fcb4cb3b71e79a14"
     },
     "europepmc-nejm": {
-      "fetchedAt": "2026-12-30T23:17:24.350Z",
+      "fetchedAt": "2026-12-31T15:29:55.680Z",
       "status": 200,
-      "contentHash": "63db0c3ae16290e9"
+      "contentHash": "4a123ced2478386b"
     },
     "fda-press": {
-      "etag": "\"1798565473\"",
-      "lastModified": "Tue, 29 Dec 2026 17:31:13 GMT",
-      "fetchedAt": "2026-12-29T18:50:50.616Z",
+      "etag": "\"1798709717\"",
+      "lastModified": "Thu, 31 Dec 2026 09:35:17 GMT",
+      "fetchedAt": "2026-12-31T15:29:46.992Z",
       "status": 200,
       "contentHash": "cef45d8acdf4286a"
     },
@@ -99,7 +99,7 @@
       "contentHash": "38e54b08c0e597f9"
     },
     "medrxiv": {
-      "fetchedAt": "2026-12-30T23:17:25.101Z",
+      "fetchedAt": "2026-12-31T15:29:55.531Z",
       "status": 200,
       "contentHash": "61d8d6857cdb0155"
     },
@@ -176,17 +176,17 @@
       "contentHash": "4d83bbaab183e9ff"
     },
     "science-news": {
-      "lastModified": "Wed, 30 Dec 2026 22:57:22 GMT",
-      "fetchedAt": "2026-12-30T23:17:23.837Z",
+      "lastModified": "Thu, 31 Dec 2026 14:57:56 GMT",
+      "fetchedAt": "2026-12-31T15:29:54.709Z",
       "status": 200,
       "contentHash": "158c6d0141a5cc80"
     },
     "statnews": {
-      "etag": "W/\"3b6c96c0a670f37a911c5e4b9feec2af\"",
-      "lastModified": "Wed, 30 Dec 2026 20:48:32 GMT",
-      "fetchedAt": "2026-12-30T23:17:19.049Z",
+      "etag": "W/\"c64d9cc3d63b506bf39af6b2b5a5c774\"",
+      "lastModified": "Thu, 31 Dec 2026 13:02:03 GMT",
+      "fetchedAt": "2026-12-31T15:29:46.873Z",
       "status": 200,
-      "contentHash": "59412adfd6ca57a4"
+      "contentHash": "a9557d75662e3064"
     }
   }
 }
